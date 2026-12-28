@@ -1,0 +1,192 @@
+/* css/tokens.css — Design tokens sampled from references */
+:root {
+  /* Page backgrounds */
+  --page-bg: #FFFFFF;
+  --card-bg: #FFFFFF;
+  --card-border: #E2EAD9;
+
+  /* Greens */
+  --green-950: #0E4A0C;    /* HARVEST wordmark, big headline green */
+  --green-800: #1E5A0F;    /* headline accent words */
+  --green-700: #2D6A16;    /* button fill, pill text */
+  --green-500: #6BB43A;
+  --lime-500: #8DC63F;     /* leaf accents */
+  --lime-300: #BCD630;     /* stat numbers on navy, bright highlights */
+
+  /* Navy / Dark */
+  --navy-950: #0A1F44;     /* headline navy, body-heading navy */
+  --navy-900: #0A2347;     /* stat strip, dark panels */
+  --navy-800: #0C2A52;
+
+  /* Text */
+  --ink: #2A2F2A;
+  --muted: #5B6B5B;
+
+  /* UI elements */
+  --pill-bg: #E5F1D6;
+  --pill-text: #2D6A16;
+  --chip-border: #D5DDD0;
+
+  /* Radii */
+  --radius-card: 10px;
+  --radius-strip: 14px;
+  --radius-btn: 6px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgba(10, 31, 68, 0.06);
+
+  /* Stage scale factor (set by stage.js) */
+  --k: 1;
+
+  /* Fonts */
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-script: 'Caveat', cursive;
+
+  /* Navbar Legibility Defaults (Header and Rail Size Pass) */
+  --navbar-height: 96px;
+  --navbar-logo-pres-h: 68px;
+  --navbar-divider-h: 58px;
+  --navbar-divider-w: 2px;
+  --navbar-divider-mt: 0px;
+  --navbar-logo-harv-h: 64px;
+  --navbar-logo-harv-mt: 0px;
+  --navbar-brand-gap: 20px;
+  --navbar-brand-top: 14px;
+  --navbar-link-size: 15px;
+  --navbar-link-weight: 600;
+  --navbar-link-spacing: 0.04em;
+  --navbar-link-top: 36px;
+  --navbar-link-gap: 22px;
+  --navbar-link-right: 402px;
+  --navbar-link-w: auto;
+  --navbar-actions-top: 20px;
+  --navbar-actions-gap: 32px;
+  --navbar-btn-w: 236px;
+  --navbar-btn-h: 55px;
+  --navbar-btn-font: 15px;
+  --navbar-btn-arrow: 18px;
+  --navbar-burger-w: 36px;
+  --navbar-burger-h: 24px;
+  --navbar-burger-mt: 0px;
+  --navbar-burger-span: 3.5px;
+  --navbar-tagline-size: 12px;
+
+  /* Left Social Rail Legibility Defaults */
+  --rail-label-left: 54px;
+  --rail-label-top: 165px;
+  --rail-label-h: 160px;
+  --rail-label-size: 14px;
+  --rail-label-color: #0A1F44;
+  --rail-line-left: 60px;
+  --rail-line-top: 345px;
+  --rail-line-h: 50px;
+  --rail-icons-left: 46px;
+  --rail-icons-top: 418px;
+  --rail-icons-gap: 28px;
+  --rail-icon-box: 30px;
+  --rail-icon-svg: 26px;
+  --rail-icon-color: #0A1F44;
+  --rail-icon-hover: #174212;
+
+  /* --- Typography Tokens: Default Legibility System --- */
+  --navbar-link-size: 14px;
+  --font-size-hero-btn: 15px;
+
+  /* Stat Strip */
+  --font-size-stat-label: 12px;       /* ref <=10px -> 12px */
+  --font-size-stat-val: 17px;         /* ref 15px -> 17px (+13.3%) */
+  --font-size-stat-sub: 13px;         /* ref 11px -> 13px */
+  --font-size-stat-text-val: 15px;    /* ref 13px -> 15px */
+  --font-size-stat-text-sub: 12px;    /* ref 10px -> 12px */
+
+  /* Why Join Section */
+  --font-size-why-join-para: 14px;    /* ref 11px -> 14px (small text) */
+  --font-size-why-join-btn: 13px;     /* ref 11px -> 13px */
+
+  /* Benefit Cards */
+  --font-size-card-title: 15.5px;     /* ref 15.5px -> unchanged */
+  --font-size-card-desc: 14px;        /* ref 10px -> 14px (card descriptions) */
+
+  /* Upcoming Events Panel */
+  --font-size-events-tab: 12px;       /* ref 10px -> 12px (micro label) */
+  --font-size-events-view-all: 12px;  /* ref 10px -> 12px (micro label) */
+  --font-size-events-date-day: 14px;  /* ref 13px -> 14px */
+  --font-size-events-date-month: 11px;/* ref 8.5px -> 11px (micro label) */
+  --font-size-events-item-title: 14px;/* ref 12px -> 14px (event row title) */
+  --font-size-events-item-sub: 12.5px;/* ref 9.5px -> 12.5px (event row descriptions) */
+}
+
+/* Reference Exact Mode (?ref=1) */
+html.ref-mode {
+  --navbar-height: 72px;
+  --navbar-logo-pres-h: 49px;
+  --navbar-divider-h: 44px;
+  --navbar-divider-w: 2px;
+  --navbar-divider-mt: 0px;
+  --navbar-logo-harv-h: 46px;
+  --navbar-logo-harv-mt: 0px;
+  --navbar-brand-gap: 15px;
+  --navbar-brand-top: 20px;
+  --navbar-link-size: 13px;
+  --navbar-link-weight: 800;
+  --navbar-link-spacing: 0.04em;
+  --navbar-link-top: 25px;
+  --navbar-link-gap: 16.5px;
+  --navbar-link-right: 345px;
+  --navbar-link-w: 641px;
+  --navbar-actions-top: 25px;
+  --navbar-actions-gap: 30px;
+  --navbar-btn-w: 189px;
+  --navbar-btn-h: 44px;
+  --navbar-btn-font: 13px;
+  --navbar-btn-arrow: 14px;
+  --navbar-burger-w: 28px;
+  --navbar-burger-h: 20px;
+  --navbar-burger-mt: 0px;
+  --navbar-burger-span: 3px;
+  --navbar-tagline-size: 8.5px;
+
+  --rail-label-left: 56px;
+  --rail-label-top: 185px;
+  --rail-label-h: 126px;
+  --rail-label-size: 10px;
+  --rail-label-color: #6C7A6D;
+  --rail-line-left: 61px;
+  --rail-line-top: 330px;
+  --rail-line-h: 44px;
+  --rail-icons-left: 51px;
+  --rail-icons-top: 396px;
+  --rail-icons-gap: 30px;
+  --rail-icon-box: 20px;
+  --rail-icon-svg: 17px;
+  --rail-icon-color: #0A1F44;
+  --rail-icon-hover: #174212;
+
+  /* --- Typography Tokens: Reference Exact Gate (?ref=1) --- */
+  --navbar-link-size: 13px;
+  --font-size-hero-btn: 13px;
+
+  /* Stat Strip */
+  --font-size-stat-label: 9.5px;
+  --font-size-stat-val: 15px;
+  --font-size-stat-sub: 11px;
+  --font-size-stat-text-val: 13px;
+  --font-size-stat-text-sub: 10px;
+
+  /* Why Join Section */
+  --font-size-why-join-para: 11px;
+  --font-size-why-join-btn: 11px;
+
+  /* Benefit Cards */
+  --font-size-card-title: 15.5px;
+  --font-size-card-desc: 10px;
+
+  /* Upcoming Events Panel */
+  --font-size-events-tab: 10px;
+  --font-size-events-view-all: 10px;
+  --font-size-events-date-day: 13px;
+  --font-size-events-date-month: 8.5px;
+  --font-size-events-item-title: 12px;
+  --font-size-events-item-sub: 9.5px;
+}

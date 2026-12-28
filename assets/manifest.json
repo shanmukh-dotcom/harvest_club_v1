@@ -1,0 +1,22 @@
+{
+  "slots": [
+    {
+      "id": "home-wordmark",
+      "page": "home",
+      "refRect": [123, 171, 627, 278],
+      "aspect": "627:278",
+      "source": "crop",
+      "path": "assets/images/home/wordmark.png",
+      "promptPath": "assets/prompts/home/home-wordmark.md"
+    },
+    {
+      "id": "home-robot-hero",
+      "page": "home",
+      "refRect": [700, 72, 836, 529],
+      "aspect": "836:529",
+      "source": "crop",
+      "path": "assets/images/home/robot-hero.png",
+      "promptPath": "assets/prompts/home/home-robot-hero.md"
+    }
+  ]
+}

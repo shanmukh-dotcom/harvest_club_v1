@@ -1,0 +1,422 @@
+/* css/effects.css — Shared visual polish layer (transform + opacity only, reduced-motion safe) */
+
+/* =========================================================
+   1. Frosted Header (80% white, 12px blur, 1px green gradient rule)
+   ========================================================= */
+.site-header {
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.site-header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  pointer-events: none;
+  z-index: 3;
+  background: linear-gradient(
+    90deg,
+    rgba(141, 190, 34, 0) 0%,
+    rgba(141, 190, 34, 0.42) 16%,
+    rgba(47, 107, 12, 0.72) 50%,
+    rgba(141, 190, 34, 0.42) 84%,
+    rgba(141, 190, 34, 0) 100%
+  );
+}
+
+/* =========================================================
+   2. Dark Panels — Faint radial green glow + 3% SVG grain
+      (injected .fx-dark-tex stays strictly behind text & never blocks clicks)
+   ========================================================= */
+.fx-dark-tex {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.fx-dark-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 64% 120% at 88% 12%, rgba(141, 190, 34, 0.16) 0%, rgba(47, 107, 12, 0.08) 40%, rgba(0, 0, 0, 0) 74%),
+    radial-gradient(ellipse 46% 95% at 10% 94%, rgba(79, 132, 2, 0.12) 0%, rgba(0, 0, 0, 0) 68%);
+}
+
+.fx-dark-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 140px 140px;
+}
+
+/* Keep direct interactive/text layers strictly above .fx-dark-tex */
+.stats-band > :not(.fx-dark-tex),
+.events-panel > :not(.fx-dark-tex),
+.mission-band > :not(.fx-dark-tex),
+.numbers-panel > :not(.fx-dark-tex),
+.next-panel > :not(.fx-dark-tex),
+.faculty-band > :not(.fx-dark-tex),
+.why-panel > :not(.fx-dark-tex),
+.message-panel > :not(.fx-dark-tex),
+[data-fx-dark] > :not(.fx-dark-tex) {
+  z-index: 1;
+}
+
+.events-panel > .events-header,
+.events-panel > .events-list,
+.events-panel > .events-dots {
+  position: relative;
+}
+
+/* =========================================================
+   3. Smoother, Longer Gradient Fades on Hero Photo Edges
+      (shared rules for inner-page heroes; Home robot has no rectangular edge)
+   ========================================================= */
+.fx-hero-fade,
+.journey-hero-img-wide,
+.events-hero-img-wide,
+.people-hero-img-wide,
+.gallery-hero-img-wide,
+.collab-hero-img-wide,
+.contact-hero-img-wide {
+  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.25) 7%, rgba(0, 0, 0, 0.72) 16%, #000 28%, #000 100%);
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.25) 7%, rgba(0, 0, 0, 0.72) 16%, #000 28%, #000 100%);
+}
+
+/* =========================================================
+   4. One-Shot Light Sweep Across Green Headline Word on Load
+   ========================================================= */
+.fx-sweep-host {
+  position: relative;
+  overflow: hidden;
+}
+
+.fx-sweep-band {
+  position: absolute;
+  top: -18%;
+  left: 0;
+  width: 44%;
+  height: 136%;
+  pointer-events: none;
+  z-index: 3;
+  mix-blend-mode: screen;
+  background: linear-gradient(
+    108deg,
+    rgba(255, 255, 255, 0) 14%,
+    rgba(255, 255, 255, 0.68) 48%,
+    rgba(255, 255, 255, 0.18) 62%,
+    rgba(255, 255, 255, 0) 86%
+  );
+  transform: translate3d(-165%, 0, 0) skewX(-20deg);
+  opacity: 0;
+  animation: fxHeadlineSweepOnce 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.55s 1 both;
+}
+
+.why-join-title .green {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  padding-right: 4px;
+}
+
+.why-join-title .green .fx-sweep-band {
+  animation-delay: 0.78s;
+}
+
+@keyframes fxHeadlineSweepOnce {
+  0% {
+    transform: translate3d(-165%, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+  16% {
+    opacity: 0.92;
+  }
+  84% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(330%, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+/* =========================================================
+   5. Card Cursor Spotlight + Nearest-Border Glow + 4deg Tilt
+      (strictly transform + opacity, never blocks clicks or covers text)
+   ========================================================= */
+.fx-card-ready {
+  position: relative;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.fx-card-ready.is-fx-tilting {
+  transition: opacity 0.24s ease !important;
+}
+
+.fx-card-spot-wrap {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.fx-card-spot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(141, 190, 34, 0.16) 0%,
+    rgba(79, 132, 2, 0.06) 40%,
+    rgba(141, 190, 34, 0) 70%
+  );
+  opacity: 0;
+  transform: translate3d(-999px, -999px, 0);
+  transition: opacity 220ms ease;
+  will-change: transform, opacity;
+}
+
+.fx-card-border {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  pointer-events: none;
+  z-index: 4;
+  overflow: hidden;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+.fx-card-border-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(141, 190, 34, 0.95) 0%,
+    rgba(67, 132, 14, 0.55) 42%,
+    rgba(141, 190, 34, 0) 72%
+  );
+  opacity: 0;
+  transform: translate3d(-999px, -999px, 0);
+  transition: opacity 220ms ease;
+  will-change: transform, opacity;
+}
+
+.fx-card-ready.is-fx-hovered .fx-card-spot,
+.fx-card-ready.is-fx-hovered .fx-card-border-glow {
+  opacity: 1;
+}
+
+/* Keep card content crisp above inner spotlight */
+.fx-card-ready > :not(.fx-card-spot-wrap):not(.fx-card-border):not(.pillar-dots):not(.pillar-corner) {
+  position: relative;
+  z-index: 1;
+}
+
+.fx-card-icon-raise {
+  will-change: transform;
+}
+
+.fx-card-ready.is-fx-tilting .fx-card-icon-raise {
+  transition: none !important;
+}
+
+/* =========================================================
+   6. Magnetic Primary Buttons + Click Press Feedback
+   ========================================================= */
+.fx-magnetic {
+  will-change: transform;
+}
+
+.fx-magnetic.is-fx-magnet {
+  transition: filter 0.16s ease !important;
+}
+
+/* Tactile press-down on click for all buttons/interactive CTAs */
+.btn-hero-secondary:active,
+.btn-know-more:active,
+.btn-hamburger:active,
+.event-dot:active,
+.overlay-close:active,
+.rail-icon:active,
+.event-arrow-btn:active,
+.fx-pressable:active {
+  transform: scale(0.955);
+  transition: transform 90ms ease;
+}
+
+/* Non-JS fallback press for magnetic buttons */
+.btn-join-header:not(.fx-magnetic):active,
+.btn-hero-primary:not(.fx-magnetic):active {
+  transform: scale(0.955);
+  transition: transform 90ms ease;
+}
+
+/* =========================================================
+   7. Circuit Light Pulses (always visible along hero accent rule + right circuit halos)
+   ========================================================= */
+.hero-accent-line {
+  position: relative;
+  overflow: hidden;
+}
+
+.fx-line-pulse {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 78px;
+  height: 4px;
+  border-radius: 999px;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(167, 224, 42, 0) 0%,
+    rgba(190, 240, 65, 0.95) 55%,
+    rgba(255, 255, 255, 0.95) 78%,
+    rgba(167, 224, 42, 0) 100%
+  );
+  transform: translate3d(-90px, 0, 0);
+  animation: fxLinePulse 4.6s cubic-bezier(0.37, 0, 0.63, 1) 1.1s infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes fxLinePulse {
+  0%, 10% {
+    transform: translate3d(-90px, 0, 0);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.95;
+  }
+  52% {
+    transform: translate3d(455px, 0, 0);
+    opacity: 0.9;
+  }
+  58%, 100% {
+    transform: translate3d(465px, 0, 0);
+    opacity: 0;
+  }
+}
+
+.fx-circuit-halo {
+  filter: blur(2.5px);
+  opacity: 0;
+}
+
+/* =========================================================
+   8. Leaf Decoration Sway (2 degrees over 6s)
+      Applied to separate leaf cutouts across pages
+   ========================================================= */
+.fx-leaf-sway,
+.stats-ideas-leaf,
+.headline-leaf,
+.quote-leaf,
+.contact-plant-bl,
+.next-sprout {
+  transform-origin: center bottom;
+  animation: fxLeafSway 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes fxLeafSway {
+  0%, 100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+/* =========================================================
+   9. Smooth Page-to-Page Transition Veil
+      (never covers text at rest, never blocks clicks, never causes scrollbars)
+   ========================================================= */
+.fx-page-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #fdfdfd;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity;
+}
+
+.fx-page-veil.is-leaving {
+  opacity: 1;
+}
+
+/* =========================================================
+   10. Reduced Motion: Turn Off All Motion Effects Cleanly
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  .fx-sweep-band,
+  .fx-line-pulse,
+  .fx-leaf-sway,
+  .stats-ideas-leaf,
+  .headline-leaf,
+  .quote-leaf,
+  .contact-plant-bl,
+  .next-sprout {
+    animation: none !important;
+    opacity: 0 !important;
+    transform: none !important;
+  }
+
+  .fx-leaf-sway,
+  .stats-ideas-leaf,
+  .headline-leaf,
+  .quote-leaf,
+  .contact-plant-bl,
+  .next-sprout {
+    opacity: 1 !important;
+  }
+
+  .fx-card-spot,
+  .fx-card-border-glow,
+  .fx-page-veil {
+    display: none !important;
+  }
+
+  .fx-card-ready,
+  .fx-card-icon-raise,
+  .fx-magnetic {
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .btn-hero-secondary:active,
+  .btn-know-more:active,
+  .btn-hamburger:active,
+  .event-dot:active,
+  .overlay-close:active,
+  .rail-icon:active,
+  .event-arrow-btn:active,
+  .fx-pressable:active,
+  .btn-join-header:active,
+  .btn-hero-primary:active {
+    transform: none !important;
+  }
+}

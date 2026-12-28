@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>if(window.innerWidth<1024&&!/[?&]desktop=1(?:&|$)/.test(location.search))location.replace('m/connect.html');</script>
+  <title>Contact — HARVEST Agri-Tech Innovation Club | Presidency University</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <div id="stage">
+    <!-- Shared Header with Tagline (CONTACT active) -->
+    <header class="site-header site-header--tagline reveal" data-delay="0">
+      <div class="header-brands">
+        <a href="index.html" class="brand-presidency" aria-label="Presidency University">
+          <img src="assets/presidency-logo.png" alt="Presidency University" class="brand-presidency-img">
+          <img src="assets/presidency-tagline.png" alt="Gain More Knowledge, Reach Greater Heights" class="brand-presidency-tagline">
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <a href="index.html" class="brand-harvest" aria-label="HARVEST AgriTech Innovation">
+          <img src="assets/harvest-logo.png" alt="HARVEST AgriTech Innovation" class="brand-harvest-img">
+        </a>
+        <span class="brand-tagline-contact">Hybrid AI and Robotics for Vitality Enhancement and Sustainable Transformation</span>
+      </div>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="journey.html" class="nav-link">Journey</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="people.html" class="nav-link">People</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="collaborations.html" class="nav-link">Collaborations</a>
+        <a href="contact.html" class="nav-link is-active" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact-form" class="btn-join-header btn-shine">
+          <span>Join Harvest</span>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button type="button" id="menu-btn" class="btn-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+          <svg width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+            <path d="M1 2h26M1 11h26M1 20h26" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Shell: Left Social Rail + Contact Canvas -->
+    <div class="contact-shell">
+      <aside class="social-rail contact-social-rail" aria-label="Follow HARVEST">
+        <span class="rail-label">Follow Harvest</span>
+        <span class="rail-divider" aria-hidden="true"></span>
+        <div class="rail-icons">
+          <!-- TODO: Replace # with official HARVEST Instagram URL -->
+          <a href="#instagram" class="rail-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.2" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/>
+            </svg>
+          </a>
+          <!-- TODO: Replace # with official HARVEST LinkedIn URL -->
+          <a href="#linkedin" class="rail-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="5.2" cy="5.6" r="2.2"/>
+              <rect x="3.2" y="9.4" width="4" height="11.6" rx="0.5"/>
+              <path d="M10 9.4h3.8v1.7c.7-1.1 2-2 3.8-2 3.1 0 4.4 2 4.4 5.3v6.6h-4v-5.9c0-1.6-.6-2.7-2.1-2.7-1.4 0-2.1.9-2.1 2.7v5.9h-3.8V9.4z"/>
+            </svg>
+          </a>
+          <!-- TODO: Replace # with official HARVEST YouTube URL -->
+          <a href="#youtube" class="rail-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 18" fill="currentColor" aria-hidden="true">
+              <path d="M23.1 2.8A3 3 0 0 0 21 .7C19.1.2 12 .2 12 .2s-7.1 0-9 .5A3 3 0 0 0 .9 2.8C.4 4.7.4 9 .4 9s0 4.3.5 6.2a3 3 0 0 0 2.1 2.1c1.9.5 9 .5 9 .5s7.1 0 9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-6.2.5-6.2s0-4.3-.5-6.2ZM9.7 12.6V5.4L15.8 9l-6.1 3.6Z"/>
+            </svg>
+          </a>
+          <a href="mailto:harvest@presidencyuniversity.in" class="rail-icon" aria-label="Email HARVEST">
+            <svg viewBox="0 0 24 20" fill="none" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="17" rx="2.5" stroke="currentColor" stroke-width="2"/>
+              <path d="M2.5 3.5L12 11l9.5-7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Bottom-left botanical plant cut out from reference (transparent background) -->
+      <img src="assets/contact-plant-bl.png" alt="" class="contact-plant-bl" aria-hidden="true">
+
+      <main class="contact-main">
+        <!-- Hero Band (12px header-to-breadcrumb clearance) -->
+        <section class="contact-hero" aria-label="Contact Us">
+          <div class="contact-hero-left">
+            <nav class="breadcrumb reveal" data-delay="40" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span class="breadcrumb-sep" aria-hidden="true">›</span>
+              <span aria-current="page">Contact</span>
+            </nav>
+
+            <div class="contact-eyebrow reveal" data-delay="70">
+              <svg width="24" height="10" viewBox="0 0 26 11" fill="none" aria-hidden="true">
+                <path d="M1 1l4 4.5L1 10h3.3l4-4.5L4.3 1H1Z" fill="#174905"/>
+                <path d="M9.5 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H9.5Z" fill="#2f6a0b"/>
+                <path d="M18 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H18Z" fill="#7ab319"/>
+              </svg>
+              <span class="contact-eyebrow-text">Contact Us</span>
+              <span class="contact-eyebrow-line" aria-hidden="true"></span>
+            </div>
+
+            <h1 class="contact-headline reveal" data-delay="110">
+              <span class="contact-headline-line">Let’s Grow</span>
+              <span class="contact-headline-line">
+                <span class="green">Together.</span>
+                <svg class="contact-headline-leaf" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="ctLeafGrad" x1="8" y1="42" x2="42" y2="8" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#1e5705"/>
+                      <stop offset="55%" stop-color="#5ca00b"/>
+                      <stop offset="100%" stop-color="#a7d41c"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M11 40C9 21 21 9 41 8c-1 20-12 31-30 32Z" fill="url(#ctLeafGrad)"/>
+                  <path d="M9 43c8-11 17-21 28-30" stroke="#e4f5be" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+
+            <p class="contact-copy reveal" data-delay="150">
+              Have a question, idea, or collaboration in mind?<br>
+              We’d love to hear from you.
+            </p>
+          </div>
+
+          <div class="contact-hero-media reveal" data-delay="140">
+            <img
+              src="assets/contact-hero.png"
+              alt="Presidency University campus at sunrise with printed text reading Ideas Grow Here and People, Ideas, Connections, A Greener Tomorrow"
+              class="contact-hero-img"
+            >
+            <img
+              src="assets/contact-hero-wide.png"
+              alt="Presidency University campus at sunrise with extended morning sky and green trees on the left, and printed text reading Ideas Grow Here and People, Ideas, Connections, A Greener Tomorrow"
+              class="contact-hero-img-wide"
+            >
+          </div>
+        </section>
+
+        <!-- Content Grid: Left (Get in Touch + Map/Come Be a Part) | Right (Send Us a Message) -->
+        <div class="contact-body">
+          <div class="contact-left-col">
+            <!-- Get in Touch (4 Cards) -->
+            <section class="touch-card reveal" data-delay="210" aria-label="Get in Touch">
+              <div class="sec-head">
+                <svg width="22" height="10" viewBox="0 0 26 11" fill="none" aria-hidden="true">
+                  <path d="M1 1l4 4.5L1 10h3.3l4-4.5L4.3 1H1Z" fill="#174905"/>
+                  <path d="M9.5 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H9.5Z" fill="#2f6a0b"/>
+                  <path d="M18 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H18Z" fill="#7ab319"/>
+                </svg>
+                <h2 class="sec-title">Get in Touch</h2>
+              </div>
+              <p class="sec-sub">Reach out through any of the following channels.</p>
+
+              <div class="touch-grid">
+                <article class="t-item">
+                  <span class="t-icon-circle" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/>
+                    </svg>
+                  </span>
+                  <h3 class="t-title">Our Location</h3>
+                  <p class="t-text">Presidency University<br>Itgalpur, Rajanakunte<br>Yelahanka, Bengaluru<br>Karnataka - 560064</p>
+                </article>
+
+                <article class="t-item">
+                  <span class="t-icon-circle" aria-hidden="true">
+                    <svg width="22" height="20" viewBox="0 0 24 20" fill="none">
+                      <rect x="2" y="2" width="20" height="16" rx="2.2" stroke="currentColor" stroke-width="2"/>
+                      <path d="M2.5 3.5L12 11l9.5-7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <h3 class="t-title">Email Us</h3>
+                  <a href="mailto:harvest@presidencyuniversity.in" class="t-link">harvest@<wbr>presidencyuniversity.in</a>
+                  <span class="t-rule" aria-hidden="true"></span>
+                  <p class="t-text">We usually respond<br>within 24 hours.</p>
+                </article>
+
+                <article class="t-item">
+                  <span class="t-icon-circle" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/>
+                    </svg>
+                  </span>
+                  <h3 class="t-title">Call Us</h3>
+                  <a href="tel:+918023097000" class="t-link">+91 80 2309 7000</a>
+                  <p class="t-text t-subline">(University Main Line)</p>
+                  <p class="t-text">Ask for HARVEST Club<br>or Student Affairs.</p>
+                </article>
+
+                <article class="t-item">
+                  <span class="t-icon-circle" aria-hidden="true">
+                    <svg width="24" height="20" viewBox="0 0 32 28" fill="currentColor">
+                      <circle cx="16" cy="8.5" r="4"/>
+                      <path d="M9.5 23v-2.2a6.5 6.5 0 0 1 13 0V23Z"/>
+                      <circle cx="6.5" cy="12" r="2.8"/>
+                      <path d="M7.5 22H3v-1.5a4.8 4.8 0 0 1 4.5-4.3Z"/>
+                      <circle cx="25.5" cy="12" r="2.8"/>
+                      <path d="M24.5 22H29v-1.5a4.8 4.8 0 0 0-4.5-4.3Z"/>
+                    </svg>
+                  </span>
+                  <h3 class="t-title">Follow Us</h3>
+                  <div class="t-socials">
+                    <!-- TODO: Replace # with official HARVEST social URLs -->
+                    <a href="#instagram" aria-label="HARVEST Instagram" class="t-soc-link">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="2.5" width="19" height="19" rx="5.2" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#linkedin" aria-label="HARVEST LinkedIn" class="t-soc-link">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5.2" cy="5.6" r="2.2"/><rect x="3.2" y="9.4" width="4" height="11.6" rx="0.5"/><path d="M10 9.4h3.8v1.7c.7-1.1 2-2 3.8-2 3.1 0 4.4 2 4.4 5.3v6.6h-4v-5.9c0-1.6-.6-2.7-2.1-2.7-1.4 0-2.1.9-2.1 2.7v5.9h-3.8V9.4z"/></svg>
+                    </a>
+                    <a href="#youtube" aria-label="HARVEST YouTube" class="t-soc-link">
+                      <svg width="22" height="16" viewBox="0 0 24 18" fill="currentColor"><path d="M23.1 2.8A3 3 0 0 0 21 .7C19.1.2 12 .2 12 .2s-7.1 0-9 .5A3 3 0 0 0 .9 2.8C.4 4.7.4 9 .4 9s0 4.3.5 6.2a3 3 0 0 0 2.1 2.1c1.9.5 9 .5 9 .5s7.1 0 9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-6.2.5-6.2s0-4.3-.5-6.2ZM9.7 12.6V5.4L15.8 9l-6.1 3.6Z"/></svg>
+                    </a>
+                  </div>
+                  <p class="t-text">Stay updated with our<br>latest events, initiatives<br>and stories.</p>
+                </article>
+              </div>
+            </section>
+
+            <!-- Find Us Here (Map + Come Be a Part of HARVEST) -->
+            <section class="map-part-card reveal" data-delay="310" aria-label="Find Us Here">
+              <div class="map-col">
+                <div class="map-head">
+                  <svg width="22" height="10" viewBox="0 0 26 11" fill="none" aria-hidden="true">
+                    <path d="M1 1l4 4.5L1 10h3.3l4-4.5L4.3 1H1Z" fill="#174905"/>
+                    <path d="M9.5 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H9.5Z" fill="#2f6a0b"/>
+                    <path d="M18 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H18Z" fill="#7ab319"/>
+                  </svg>
+                  <h2 class="sec-title">Find Us Here</h2>
+                  <span class="map-head-sub">Visit our campus and be a part of our journey.</span>
+                </div>
+                <div class="map-frame">
+                  <img src="assets/contact-map.png" alt="Map showing Presidency University, Itgalpur, Bengaluru pin near Yelahanka, Doddaballapura Road, and International Airport" class="map-img">
+                </div>
+              </div>
+
+              <div class="part-col">
+                <div class="part-top">
+                  <svg class="part-sprout" width="38" height="44" viewBox="0 0 40 48" fill="none" aria-hidden="true">
+                    <path d="M20 44V18" stroke="#2f6c09" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M20 26C10 24 6 16 6 10c8 0 14 6 14 16Z" fill="#6fb01a"/>
+                    <path d="M20 22C30 20 34 12 34 6c-8 0-14 6-14 16Z" fill="#2d6d08"/>
+                    <path d="M12 44h16" stroke="#2d6d08" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                  <div class="part-copy">
+                    <h3 class="part-title">Come Be a Part of HARVEST</h3>
+                    <p class="part-desc">Whether you’re a student, faculty member, industry partner, or a changemaker — our doors are always open.</p>
+                  </div>
+                </div>
+                <blockquote class="part-quote">
+                  <span class="pq-mark" aria-hidden="true">“</span>
+                  <p>Great ideas often begin<br>with a simple conversation.<span class="pq-close" aria-hidden="true">”</span></p>
+                  <span class="pq-rule" aria-hidden="true"></span>
+                </blockquote>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right: Dark Send Us a Message Panel -->
+          <section class="message-panel reveal" data-delay="260" aria-label="Send Us a Message">
+            <img src="assets/contact-form-leaves-tr.png" alt="" class="msg-leaves-tr" aria-hidden="true">
+
+            <div class="msg-inner">
+              <div class="msg-form-side">
+                <div class="msg-head">
+                  <svg width="24" height="10" viewBox="0 0 26 11" fill="none" aria-hidden="true">
+                    <path d="M1 1l4 4.5L1 10h3.3l4-4.5L4.3 1H1Z" fill="#e8eef4"/>
+                    <path d="M9.5 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H9.5Z" fill="#c7d5e2"/>
+                    <path d="M18 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H18Z" fill="#a6c40b"/>
+                  </svg>
+                  <h2 class="msg-title">Send Us a Message</h2>
+                </div>
+                <p class="msg-sub">Fill in the details and we’ll get back to you soon.</p>
+
+                <form id="contact-form" class="c-form" novalidate>
+                  <div class="c-row-2">
+                    <label class="c-field">
+                      <span class="c-label">Your Name <abbr title="required">*</abbr></span>
+                      <input type="text" id="cf-name" name="name" class="c-input" placeholder="Enter your name" required autocomplete="name">
+                    </label>
+                    <label class="c-field">
+                      <span class="c-label">Your Email <abbr title="required">*</abbr></span>
+                      <input type="email" id="cf-email" name="email" class="c-input" placeholder="Enter your email" required autocomplete="email">
+                    </label>
+                  </div>
+
+                  <label class="c-field">
+                    <span class="c-label">Subject <abbr title="required">*</abbr></span>
+                    <div class="c-select-wrap">
+                      <select id="cf-subject" name="subject" class="c-input c-select" required>
+                        <option value="">Select a subject</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="collab">Collaboration / Partnership</option>
+                        <option value="membership">Membership / Join HARVEST</option>
+                        <option value="event">Event Inquiry</option>
+                        <option value="other">Other</option>
+                      </select>
+                      <svg class="c-caret" width="11" height="7" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                        <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </div>
+                  </label>
+
+                  <label class="c-field c-field-grow">
+                    <span class="c-label">Message <abbr title="required">*</abbr></span>
+                    <textarea id="cf-message" name="message" class="c-input c-textarea" placeholder="Type your message here..." required></textarea>
+                  </label>
+
+                  <div class="c-form-foot">
+                    <label class="c-consent">
+                      <input type="checkbox" id="cf-consent" name="consent" required>
+                      <span>I agree to be contacted by HARVEST.</span>
+                    </label>
+
+                    <button type="submit" id="cf-submit" class="btn-send-msg btn-shine">
+                      <span>Send Message</span>
+                      <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                        <path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              <aside class="msg-right-decor" aria-hidden="true">
+                <ul class="msg-words">
+                  <li>Inquire</li>
+                  <li>Collaborate</li>
+                  <li>Support</li>
+                  <li>Join</li>
+                  <li>Make an Impact</li>
+                </ul>
+
+                <div class="msg-script-wrap">
+                  <svg class="msg-script-leaf" viewBox="0 0 48 48" fill="none">
+                    <path d="M11 40C9 21 21 9 41 8c-1 20-12 31-30 32Z" fill="#a6cf0e"/>
+                    <path d="M9 43c8-11 17-21 28-30" stroke="#e4f5be" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                  <span class="msg-script">A<br>Greener<br>Tomorrow<br>Together</span>
+                </div>
+              </aside>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- Shared Stats Band with "Ideas Grow Here" (14px bottom gap) -->
+    <div class="contact-stats-wrap">
+      <section class="stats-band contact-stats-band reveal" data-delay="520" aria-label="HARVEST highlights">
+        <div class="stat-item">
+          <svg class="stat-icon" width="42" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <rect x="4" y="8" width="36" height="31" rx="4" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 16h36M14 4v8M30 4v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <rect x="11" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="20" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="29" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="11" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="20" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="29" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Established On</span>
+            <span class="stat-value-lime">10 NOV 2023</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="48" height="42" viewBox="0 0 50 42" fill="none" aria-hidden="true">
+            <circle cx="25" cy="12" r="5.5" stroke="currentColor" stroke-width="2"/>
+            <path d="M15.5 34v-4.5a9.5 9.5 0 0 1 19 0V34a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="10.5" cy="16" r="4" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M11.5 33.5H5a2 2 0 0 1-2-2v-2.2A7 7 0 0 1 13.8 23" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+            <circle cx="39.5" cy="16" r="4" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M38.5 33.5H45a2 2 0 0 0 2-2v-2.2A7 7 0 0 0 36.2 23" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Club Members</span>
+            <span class="stat-value-lime">--</span>
+            <span class="stat-value-sub">members (to be updated)</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="45" height="45" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+            <circle cx="21" cy="25" r="16" stroke="currentColor" stroke-width="2"/>
+            <circle cx="21" cy="25" r="10.5" stroke="currentColor" stroke-width="1.9"/>
+            <circle cx="21" cy="25" r="5" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M21 25L39 7M34 6h5v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M33.5 12.5l4-4M38 11l3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Events &amp; Initiatives</span>
+            <span class="stat-value-lime">14</span>
+            <span class="stat-value-sub">events planned, 2026-27</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="50" height="41" viewBox="0 0 54 42" fill="none" aria-hidden="true">
+            <path d="M22.5 11.5h5.2a3.5 3.5 0 0 1 2.4 1L40 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 16l6.8-6.8a2.5 2.5 0 0 1 3.5 0l3.7 3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M51 16l-6.8-6.8a2.5 2.5 0 0 0-3.5 0l-8.2 8.2a3 3 0 0 1-4.2 0l-2.3-2.3a3 3 0 0 0-4.2 0l-3.3 3.3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4.5 22.5l9.5 9.5a3.2 3.2 0 0 0 4.5 0l1.2-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M49.5 22.5l-10 10a3 3 0 0 1-4.2 0l-1.5-1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18.5 29.5l3.8 3.8a2.8 2.8 0 0 0 4 0l1.2-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 27.5l4.2 4.2a2.6 2.6 0 0 0 3.7 0l1.1-1.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M29 24.5l4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4 16.5l4.5 4.5M50 16.5l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Collaborations</span>
+            <span class="stat-value-text">Industry &amp; Academia<br>Partners</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="42" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <circle cx="22" cy="22" r="18" stroke="currentColor" stroke-width="2"/>
+            <ellipse cx="22" cy="22" rx="8.5" ry="18" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M4 22h36M7.5 13h29M7.5 31h29M22 4v36" stroke="currentColor" stroke-width="1.7"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Focus Areas</span>
+            <span class="stat-value-text">AI<span class="stat-dot" aria-hidden="true"></span>Robotics<br>AgriTech<span class="stat-dot" aria-hidden="true"></span>Sustainability</span>
+          </div>
+        </div>
+
+        <div class="stats-ideas-mark">
+          <span class="stats-ideas-script">
+            Ideas<br>Grow<br>Here
+          </span>
+          <svg class="stats-ideas-leaf" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M11 40C9 21 21 9 41 8c-1 20-12 31-30 32Z" fill="#a6cf0e"/>
+            <path d="M9 43c8-11 17-21 28-30" stroke="#e4f5be" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </section>
+    </div>
+
+    <!-- Form Feedback Overlay (never changes page height; never claims message was sent) -->
+    <div id="form-modal" class="overlay-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="form-modal-title">
+      <div class="overlay-card">
+        <div class="overlay-head">
+          <h2 id="form-modal-title" class="overlay-title" style="font-size:24px;">Notice</h2>
+          <button type="button" id="form-modal-close" class="overlay-close" aria-label="Close message dialog">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <p id="form-modal-text" style="font-size:14.5px; line-height:1.55; color:#2b3e50;"></p>
+      </div>
+    </div>
+
+    <!-- Navigation Drawer Overlay -->
+    <div id="nav-drawer" class="drawer-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation menu">
+      <div class="drawer-panel">
+        <div class="overlay-head">
+          <span class="overlay-title" style="font-size:22px;">HARVEST</span>
+          <button type="button" id="drawer-close" class="overlay-close" aria-label="Close menu">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <a href="index.html" class="drawer-link">Home</a>
+        <a href="about.html" class="drawer-link">About</a>
+        <a href="journey.html" class="drawer-link">Journey</a>
+        <a href="events.html" class="drawer-link">Events</a>
+        <a href="people.html" class="drawer-link">People</a>
+        <a href="gallery.html" class="drawer-link">Gallery</a>
+        <a href="collaborations.html" class="drawer-link">Collaborations</a>
+        <a href="contact.html" class="drawer-link is-active">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/fit.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

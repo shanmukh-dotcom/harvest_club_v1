@@ -1,0 +1,89 @@
+<!-- SVG Symbol definitions for HARVEST -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <!-- Green leaf glyph -->
+  <symbol id="icon-leaf" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/>
+  </symbol>
+
+  <!-- Triple chevron mark -->
+  <symbol id="icon-chevrons" viewBox="0 0 48 18">
+    <path d="M0 0 L12 9 L0 18" stroke="#1E5A0F" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14 0 L26 9 L14 18" stroke="#6BB43A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 0 L40 9 L28 18" stroke="#A0AFA0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Arrow right -->
+  <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+    <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Play triangle -->
+  <symbol id="icon-play" viewBox="0 0 24 24">
+    <polygon points="6 4 20 12 6 20 6 4" fill="currentColor"/>
+  </symbol>
+
+  <!-- Calendar icon -->
+  <symbol id="icon-calendar" viewBox="0 0 24 24">
+    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="1.8"/>
+    <line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="1.8"/>
+    <line x1="3" y1="10" x2="21" y2="10" stroke="currentColor" stroke-width="1.8"/>
+  </symbol>
+
+  <!-- Users icon -->
+  <symbol id="icon-users" viewBox="0 0 24 24">
+    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <circle cx="9" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  </symbol>
+
+  <!-- Target icon -->
+  <symbol id="icon-target" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <circle cx="12" cy="12" r="2" fill="currentColor"/>
+  </symbol>
+
+  <!-- Handshake icon -->
+  <symbol id="icon-handshake" viewBox="0 0 24 24">
+    <path d="m11 17 2 2a1 1 0 0 0 1.4 0l4.3-4.3a1 1 0 0 0 0-1.4L15 10" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="m13 7.1 1.9-1.9a1 1 0 0 1 1.4 0l3.6 3.6a1 1 0 0 1 0 1.4L18 12.1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M2 14h6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M22 10h-4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="m14 14-4-4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  </symbol>
+
+  <!-- Globe icon -->
+  <symbol id="icon-globe" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  </symbol>
+
+  <!-- Instagram -->
+  <symbol id="icon-instagram" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+
+  <!-- LinkedIn -->
+  <symbol id="icon-linkedin" viewBox="0 0 24 24">
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <rect x="2" y="9" width="4" height="12" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor"/>
+  </symbol>
+
+  <!-- YouTube -->
+  <symbol id="icon-youtube" viewBox="0 0 24 24">
+    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor"/>
+  </symbol>
+
+  <!-- Mail -->
+  <symbol id="icon-mail" viewBox="0 0 24 24">
+    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <polyline points="22,6 12,13 2,6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  </symbol>
+</svg>

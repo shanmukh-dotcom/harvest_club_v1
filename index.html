@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <script>if(window.innerWidth<1024&&!/[?&]desktop=1(?:&|$)/.test(location.search))location.replace('m/home.html');</script>
+  <title>HARVEST — Agri-Tech Innovation Club | Presidency University</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/effects.css">
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+  <div id="stage">
+    <!-- Subtle edge dot patterns matching reference -->
+    <div class="edge-dots edge-dots-left" aria-hidden="true"></div>
+    <div class="edge-dots edge-dots-right" aria-hidden="true"></div>
+
+    <!-- Shared Header (no tagline on Home) -->
+    <header class="site-header reveal" data-delay="0">
+      <div class="header-brands">
+        <a href="index.html" class="brand-presidency" aria-label="Presidency University">
+          <img src="assets/presidency-logo.png" alt="Presidency University" class="brand-presidency-img">
+          <img src="assets/presidency-tagline.png" alt="Gain More Knowledge, Reach Greater Heights" class="brand-presidency-tagline">
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <a href="index.html" class="brand-harvest" aria-label="HARVEST AgriTech Innovation">
+          <img src="assets/harvest-logo.png" alt="HARVEST AgriTech Innovation" class="brand-harvest-img">
+        </a>
+      </div>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="journey.html" class="nav-link">Journey</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="people.html" class="nav-link">People</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="collaborations.html" class="nav-link">Collaborations</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn-join-header btn-shine">
+          <span>Join Harvest</span>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button type="button" id="menu-btn" class="btn-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+          <svg width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+            <path d="M1 2h26M1 11h26M1 20h26" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main shell: Left Rail + Content -->
+    <div class="page-shell">
+      <aside class="social-rail" aria-label="Follow HARVEST">
+        <span class="rail-label">Follow Harvest</span>
+        <span class="rail-divider" aria-hidden="true"></span>
+        <div class="rail-icons">
+          <!-- TODO: Replace # with official HARVEST Instagram URL -->
+          <a href="#instagram" class="rail-icon" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.2" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/>
+            </svg>
+          </a>
+          <!-- TODO: Replace # with official HARVEST LinkedIn URL -->
+          <a href="#linkedin" class="rail-icon" aria-label="LinkedIn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="5.2" cy="5.6" r="2.2"/>
+              <rect x="3.2" y="9.4" width="4" height="11.6" rx="0.5"/>
+              <path d="M10 9.4h3.8v1.7c.7-1.1 2-2 3.8-2 3.1 0 4.4 2 4.4 5.3v6.6h-4v-5.9c0-1.6-.6-2.7-2.1-2.7-1.4 0-2.1.9-2.1 2.7v5.9h-3.8V9.4z"/>
+            </svg>
+          </a>
+          <!-- TODO: Replace # with official HARVEST YouTube URL -->
+          <a href="#youtube" class="rail-icon" aria-label="YouTube">
+            <svg width="21" height="16" viewBox="0 0 24 18" fill="currentColor" aria-hidden="true">
+              <path d="M23.1 2.8A3 3 0 0 0 21 .7C19.1.2 12 .2 12 .2s-7.1 0-9 .5A3 3 0 0 0 .9 2.8C.4 4.7.4 9 .4 9s0 4.3.5 6.2a3 3 0 0 0 2.1 2.1c1.9.5 9 .5 9 .5s7.1 0 9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-6.2.5-6.2s0-4.3-.5-6.2ZM9.7 12.6V5.4L15.8 9l-6.1 3.6Z"/>
+            </svg>
+          </a>
+          <a href="contact.html" class="rail-icon" aria-label="Email HARVEST">
+            <svg width="21" height="18" viewBox="0 0 24 20" fill="none" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="17" rx="2.5" stroke="currentColor" stroke-width="2"/>
+              <path d="M2.5 3.5L12 11l9.5-7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </aside>
+
+      <main class="home-main">
+        <!-- Hero Row -->
+        <section class="hero-row" aria-label="Introduction">
+          <!-- Faint drifting leaf particles (leaves parallax layer: 12px, pointer-events: none) -->
+          <div class="hero-particles" data-fx-parallax="12" aria-hidden="true">
+            <svg class="leaf-particle leaf-p1" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4C11 4 4 10 4 20c10 0 16-7 16-16ZM7 17c3-4 6-7 10-9"/></svg>
+            <svg class="leaf-particle leaf-p2" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4C11 4 4 10 4 20c10 0 16-7 16-16Z"/></svg>
+            <svg class="leaf-particle leaf-p3" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4C11 4 4 10 4 20c10 0 16-7 16-16Z"/></svg>
+            <svg class="leaf-particle leaf-p4" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4C11 4 4 10 4 20c10 0 16-7 16-16Z"/></svg>
+            <svg class="leaf-particle leaf-p5" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4C11 4 4 10 4 20c10 0 16-7 16-16Z"/></svg>
+          </div>
+
+          <div class="hero-left">
+            <div class="hero-left-inner">
+              <div class="hero-wordmark-wrap reveal" data-delay="70">
+                <img
+                  src="assets/wordmark@2x.png"
+                  alt="HARVEST Agri-Tech Innovation Club — Innovate. Lead. Impact."
+                  class="hero-wordmark"
+                >
+              </div>
+              <div class="hero-accent-line reveal" data-delay="120" aria-hidden="true"></div>
+              <p class="hero-desc reveal" data-delay="150">
+                Bringing together technology and agriculture to build smart solutions<br>
+                for real-world problems and create a sustainable future.
+              </p>
+              <div class="hero-ctas reveal" data-delay="220">
+                <a href="about.html" class="btn-hero-primary btn-shine">
+                  <span>Explore Harvest</span>
+                  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                    <path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <button type="button" id="watch-intro-btn" class="btn-hero-secondary">
+                  <span>Watch Intro</span>
+                  <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <circle cx="10" cy="10" r="8.2" stroke="currentColor" stroke-width="1.4"/>
+                    <path d="M8.4 6.8L13.4 10l-5 3.2V6.8Z" fill="currentColor"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div id="hero-robot-anchor" class="hero-robot-anchor reveal" data-delay="180">
+              <div class="hero-robot-wrap" data-fx-parallax="4">
+                <div class="hero-robot-glow" aria-hidden="true"></div>
+                <div class="hero-bubble-shadow" aria-hidden="true"></div>
+                <img
+                  src="assets/hero-robot@2x.png"
+                  alt="HARVEST agri-tech robot pointing toward headline with speech bubble reading Your Idea Can Change Tomorrow and icons for AI, drone, rover, and smart agriculture"
+                  class="hero-robot-img"
+                >
+                <div class="hero-visor-glow" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Faint circuit continuation to the right of the robot on wide windows -->
+          <svg id="hero-right-circuits" class="hero-right-circuits" viewBox="0 0 360 506" preserveAspectRatio="xMinYMid slice" fill="none" aria-hidden="true">
+            <defs>
+              <pattern id="heroCircuitDots" width="14" height="14" patternUnits="userSpaceOnUse">
+                <circle cx="7" cy="7" r="1" fill="#7aa644" opacity="0.22"/>
+              </pattern>
+              <linearGradient id="heroCircuitFade" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+                <stop offset="18%" stop-color="#ffffff" stop-opacity="1"/>
+                <stop offset="88%" stop-color="#ffffff" stop-opacity="0.85"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0.35"/>
+              </linearGradient>
+              <mask id="heroDotMask">
+                <rect x="0" y="0" width="360" height="506" fill="url(#heroCircuitFade)"/>
+              </mask>
+            </defs>
+
+            <rect x="0" y="40" width="360" height="440" fill="url(#heroCircuitDots)" mask="url(#heroDotMask)"/>
+
+            <!-- Upper traces continuing off drone hexagon -->
+            <g stroke="#7aa644" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.42">
+              <path d="M0 92h44l18-18h76"/>
+              <circle cx="142" cy="74" r="3.5" fill="#fdfdfd"/>
+              <path d="M0 112h28l22 22h68l16-16h54"/>
+              <circle cx="192" cy="118" r="3" fill="#8dbe22" stroke="none"/>
+              <path d="M52 134v32l18 18h46"/>
+              <circle cx="120" cy="184" r="3.2" fill="#fdfdfd"/>
+            </g>
+
+            <!-- Mid traces with subtle dashed guide arc -->
+            <g stroke="#7aa644" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" opacity="0.36">
+              <path d="M0 246h62l22-22h64l18 18h42"/>
+              <circle cx="212" cy="242" r="3.5" fill="#fdfdfd"/>
+              <path d="M0 268h36l16 16h58"/>
+              <circle cx="114" cy="284" r="2.6" fill="#8dbe22" stroke="none"/>
+              <path d="M0 298h82l14-14h14"/>
+              <path d="M18 328h46l24 24h72" stroke-dasharray="2 5"/>
+            </g>
+
+            <!-- Lower traces continuing off seedling hexagon -->
+            <g stroke="#7aa644" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.4">
+              <path d="M0 404h38l20-20h54l16 16h62"/>
+              <circle cx="194" cy="400" r="3.5" fill="#fdfdfd"/>
+              <path d="M0 438h74l18-18h44"/>
+              <circle cx="140" cy="420" r="2.8" fill="#8dbe22" stroke="none"/>
+              <path d="M0 462h112l16 16h78"/>
+              <circle cx="210" cy="478" r="3.2" fill="#fdfdfd"/>
+            </g>
+
+            <!-- Delicate accent hexagons echoing hero icons -->
+            <g stroke="#7aa644" stroke-width="1" opacity="0.24">
+              <polygon points="104,148 122,158 122,178 104,188 86,178 86,158"/>
+              <polygon points="154,316 174,327 174,349 154,360 134,349 134,327"/>
+            </g>
+
+            <!-- Traveling light dots along circuit traces -->
+            <circle class="circuit-dot circuit-dot-1" cx="0" cy="92" r="2.6" fill="#b4eb22"/>
+            <circle class="circuit-dot circuit-dot-2" cx="0" cy="246" r="2.6" fill="#a7dc1f"/>
+            <circle class="circuit-dot circuit-dot-3" cx="0" cy="404" r="2.6" fill="#b4eb22"/>
+          </svg>
+        </section>
+
+        <!-- Stats Band -->
+        <section class="stats-band reveal" data-delay="280" aria-label="HARVEST highlights">
+          <div class="stat-item">
+            <svg class="stat-icon stat-icon-cal" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <rect x="4" y="8" width="36" height="31" rx="4" stroke="currentColor" stroke-width="2"/>
+              <path d="M4 16h36M14 4v8M30 4v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <rect x="11" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+              <rect x="20" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+              <rect x="29" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+              <rect x="11" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+              <rect x="20" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+              <rect x="29" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            </svg>
+            <div class="stat-copy">
+              <span class="stat-label">Established On</span>
+              <span class="stat-value-lime">10 NOV 2023</span>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <svg class="stat-icon stat-icon-users" viewBox="0 0 50 42" fill="none" aria-hidden="true">
+              <circle cx="25" cy="12" r="5.5" stroke="currentColor" stroke-width="2"/>
+              <path d="M15.5 34v-4.5a9.5 9.5 0 0 1 19 0V34a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="10.5" cy="16" r="4" stroke="currentColor" stroke-width="1.9"/>
+              <path d="M11.5 33.5H5a2 2 0 0 1-2-2v-2.2A7 7 0 0 1 13.8 23" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+              <circle cx="39.5" cy="16" r="4" stroke="currentColor" stroke-width="1.9"/>
+              <path d="M38.5 33.5H45a2 2 0 0 0 2-2v-2.2A7 7 0 0 0 36.2 23" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+            </svg>
+            <div class="stat-copy">
+              <span class="stat-label">Club Members</span>
+              <span class="stat-value-lime">--</span>
+              <span class="stat-value-sub">members (to be updated)</span>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <svg class="stat-icon stat-icon-target" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+              <circle cx="21" cy="25" r="16" stroke="currentColor" stroke-width="2"/>
+              <circle cx="21" cy="25" r="10.5" stroke="currentColor" stroke-width="1.9"/>
+              <circle cx="21" cy="25" r="5" stroke="currentColor" stroke-width="1.9"/>
+              <path d="M21 25L39 7M34 6h5v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M33.5 12.5l4-4M38 11l3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <div class="stat-copy">
+              <span class="stat-label">Events &amp; Initiatives</span>
+              <span class="stat-value-lime">14</span>
+              <span class="stat-value-sub">events planned, 2026-27</span>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <svg class="stat-icon stat-icon-handshake" viewBox="0 0 54 42" fill="none" aria-hidden="true">
+              <path d="M22.5 11.5h5.2a3.5 3.5 0 0 1 2.4 1L40 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3 16l6.8-6.8a2.5 2.5 0 0 1 3.5 0l3.7 3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M51 16l-6.8-6.8a2.5 2.5 0 0 0-3.5 0l-8.2 8.2a3 3 0 0 1-4.2 0l-2.3-2.3a3 3 0 0 0-4.2 0l-3.3 3.3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M4.5 22.5l9.5 9.5a3.2 3.2 0 0 0 4.5 0l1.2-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M49.5 22.5l-10 10a3 3 0 0 1-4.2 0l-1.5-1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M18.5 29.5l3.8 3.8a2.8 2.8 0 0 0 4 0l1.2-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M24 27.5l4.2 4.2a2.6 2.6 0 0 0 3.7 0l1.1-1.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M29 24.5l4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M4 16.5l4.5 4.5M50 16.5l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <div class="stat-copy">
+              <span class="stat-label">Collaborations</span>
+              <span class="stat-value-text">Industry &amp; Academia<br>Partners</span>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <svg class="stat-icon stat-icon-globe" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <circle cx="22" cy="22" r="18" stroke="currentColor" stroke-width="2"/>
+              <ellipse cx="22" cy="22" rx="8.5" ry="18" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M4 22h36M7.5 13h29M7.5 31h29M22 4v36" stroke="currentColor" stroke-width="1.7"/>
+            </svg>
+            <div class="stat-copy">
+              <span class="stat-label">Focus Areas</span>
+              <span class="stat-value-text">AI<span class="stat-dot" aria-hidden="true"></span>Robotics<br>AgriTech<span class="stat-dot" aria-hidden="true"></span>Sustainability</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Row: Why Join | 4 Cards | Upcoming Events -->
+        <section class="home-bottom" aria-label="Why join HARVEST and upcoming events">
+          <div class="why-join reveal" data-delay="360">
+            <div class="chevrons" aria-hidden="true">
+              <svg width="44" height="12" viewBox="0 0 44 12" fill="none">
+                <path d="M1 1l4 5-4 5h3.5l4-5-4-5H1Z" fill="#174905"/>
+                <path d="M9.5 1l4 5-4 5H13l4-5-4-5H9.5Z" fill="#2f6a0b"/>
+                <path d="M18 1l4 5-4 5h3.5l4-5-4-5H18Z" fill="#9ea5a2"/>
+                <path d="M26.5 1l4 5-4 5H30l4-5-4-5h-3.5Z" fill="#3a740c"/>
+                <path d="M35 1l4 5-4 5h3.5l4-5-4-5H35Z" fill="#7ab319"/>
+              </svg>
+            </div>
+            <h2 class="why-join-title">
+              Why Join
+              <span class="green">Harvest?</span>
+            </h2>
+            <span class="why-join-rule" aria-hidden="true"></span>
+            <p class="why-join-desc">
+              Work on real-world projects, collaborate with like-minded people, and build skills that make an impact.
+            </p>
+            <a href="about.html" class="btn-know-more">
+              <span>Know More</span>
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+                <path d="M1 5h11M8.2 1.2L12.2 5l-4 3.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card reveal" data-delay="420">
+              <div class="pillar-circle" aria-hidden="true">
+                <svg width="31" height="31" viewBox="0 0 36 36" fill="none">
+                  <path d="M18 6a8 8 0 0 0-5.2 14.1c1 .9 1.6 2 1.8 3.2h6.8c.2-1.2.8-2.3 1.8-3.2A8 8 0 0 0 18 6Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                  <path d="M14.8 26.2h6.4M15.8 29h4.4M18 1.8v2.4M6 14h2.5M27.5 14H30M9.3 5.5l1.8 1.8M24.9 7.3l1.8-1.8M9.3 22.5l1.8-1.8M24.9 20.7l1.8 1.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  <path d="M15.8 14.5c0-1.4 1.1-2.5 2.4-2.5 1 0 1.8.6 2.1 1.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Innovate</h3>
+              <span class="pillar-rule" aria-hidden="true"></span>
+              <p class="pillar-desc">Work on real-world projects with cutting-edge technology.</p>
+              <span class="pillar-dots" aria-hidden="true"></span>
+              <span class="pillar-corner" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 14L13.5 2.5v11L2 14Z" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/>
+                  <path d="M7.5 8.5l5.5 5" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </article>
+
+            <article class="pillar-card reveal" data-delay="480">
+              <div class="pillar-circle" aria-hidden="true">
+                <svg width="33" height="29" viewBox="0 0 40 34" fill="none">
+                  <circle cx="20" cy="10" r="4.8" stroke="currentColor" stroke-width="1.9"/>
+                  <path d="M12.5 27v-3.5a7.5 7.5 0 0 1 15 0V27H12.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                  <circle cx="9" cy="14" r="3.4" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M10 26.5H4.2v-2.2A5.5 5.5 0 0 1 12.2 19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="31" cy="14" r="3.4" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M30 26.5h5.8v-2.2A5.5 5.5 0 0 0 27.8 19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Collaborate</h3>
+              <span class="pillar-rule" aria-hidden="true"></span>
+              <p class="pillar-desc">Learn, share and grow with a passionate community.</p>
+              <span class="pillar-dots" aria-hidden="true"></span>
+              <span class="pillar-corner" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 14L13.5 2.5v11L2 14Z" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/>
+                  <path d="M7.5 8.5l5.5 5" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </article>
+
+            <article class="pillar-card reveal" data-delay="540">
+              <div class="pillar-circle" aria-hidden="true">
+                <svg width="31" height="31" viewBox="0 0 38 38" fill="none">
+                  <circle cx="17" cy="21" r="12" stroke="currentColor" stroke-width="1.9"/>
+                  <circle cx="17" cy="21" r="7.5" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="17" cy="21" r="3.2" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M17 21L31.5 6.5M27.5 5.5h4.5V10" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Lead</h3>
+              <span class="pillar-rule" aria-hidden="true"></span>
+              <p class="pillar-desc">Take initiative, build skills and become a future leader.</p>
+              <span class="pillar-dots" aria-hidden="true"></span>
+              <span class="pillar-corner" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 14L13.5 2.5v11L2 14Z" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/>
+                  <path d="M7.5 8.5l5.5 5" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </article>
+
+            <article class="pillar-card reveal" data-delay="600">
+              <div class="pillar-circle" aria-hidden="true">
+                <svg width="31" height="31" viewBox="0 0 36 36" fill="none">
+                  <path d="M18 30V14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+                  <path d="M18 14c-3.5-2.5-4.5-7.5 0-9.5 4.5 2 3.5 7 0 9.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M18 22c-5.5 1.5-10-1.5-10-7.5 5.5-.5 9.5 2 10 7.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M18 19c5.5 1.5 10-1.5 10-7.5-5.5-.5-9.5 2-10 7.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Impact</h3>
+              <span class="pillar-rule" aria-hidden="true"></span>
+              <p class="pillar-desc">Create solutions that drive sustainability and positive change.</p>
+              <span class="pillar-dots" aria-hidden="true"></span>
+              <span class="pillar-corner" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+                  <path d="M2 14L13.5 2.5v11L2 14Z" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/>
+                  <path d="M7.5 8.5l5.5 5" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </article>
+          </div>
+
+          <!-- Upcoming Events Dark Panel -->
+          <aside class="events-panel reveal" data-delay="660" aria-label="Upcoming Events">
+            <div class="events-header">
+              <svg class="events-tab-bg" viewBox="0 0 232 33" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="eventsTabGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#3c7301"/>
+                    <stop offset="100%" stop-color="#2c5b01"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0 0h232l-13.5 26.5A12 12 0 0 1 207.8 33H0V0Z" fill="url(#eventsTabGrad)"/>
+              </svg>
+              <span class="events-tab-label">Upcoming Events</span>
+              <a href="events.html" class="events-view-all">
+                <span>View All</span>
+                <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+                  <path d="M1 5h11M8.2 1.2L12.2 5l-4 3.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="events-list">
+              <a href="events.html" class="event-row">
+                <div class="event-date">
+                  <span class="event-day">15</span>
+                  <span class="event-month">JUN</span>
+                </div>
+                <div class="event-info">
+                  <span class="event-title">Ai in Agriculture Workshop</span>
+                  <span class="event-sub">Hands-on session on AI applications in modern farming.</span>
+                </div>
+                <span class="event-arrow-btn" aria-hidden="true">
+                  <svg width="12" height="10" viewBox="0 0 12 10" fill="none">
+                    <path d="M1 5h9M6.8 1.5L10.3 5 6.8 8.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+
+              <a href="events.html" class="event-row">
+                <div class="event-date">
+                  <span class="event-day">28</span>
+                  <span class="event-month">JUN</span>
+                </div>
+                <div class="event-info">
+                  <span class="event-title">Harvest Hackathon 1.0</span>
+                  <span class="event-sub">Solve real problems. Build real solutions.</span>
+                </div>
+                <span class="event-arrow-btn" aria-hidden="true">
+                  <svg width="12" height="10" viewBox="0 0 12 10" fill="none">
+                    <path d="M1 5h9M6.8 1.5L10.3 5 6.8 8.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+
+              <a href="events.html" class="event-row">
+                <div class="event-date">
+                  <span class="event-day">12</span>
+                  <span class="event-month">JUL</span>
+                </div>
+                <div class="event-info">
+                  <span class="event-title">Industry Connect</span>
+                  <span class="event-sub">Interact with innovators and industry leaders.</span>
+                </div>
+                <span class="event-arrow-btn" aria-hidden="true">
+                  <svg width="12" height="10" viewBox="0 0 12 10" fill="none">
+                    <path d="M1 5h9M6.8 1.5L10.3 5 6.8 8.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+
+            <div class="events-dots" role="tablist" aria-label="Upcoming event slides">
+              <button type="button" class="event-dot is-active" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+              <button type="button" class="event-dot" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+              <button type="button" class="event-dot" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+              <button type="button" class="event-dot" role="tab" aria-selected="false" aria-label="Slide 4"></button>
+              <button type="button" class="event-dot" role="tab" aria-selected="false" aria-label="Slide 5"></button>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <!-- Intro Video Overlay (TODO: embed actual intro video) -->
+    <div id="intro-modal" class="overlay-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="intro-modal-title">
+      <div class="overlay-card">
+        <div class="overlay-head">
+          <h2 id="intro-modal-title" class="overlay-title">HARVEST Intro Video</h2>
+          <button type="button" id="intro-close" class="overlay-close" aria-label="Close modal">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <p style="font-size:14px; line-height:1.5; color:#334155;">
+          Intro video placeholder (TODO: connect the official HARVEST introduction video URL).
+        </p>
+      </div>
+    </div>
+
+    <!-- Navigation Drawer Overlay -->
+    <div id="nav-drawer" class="drawer-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation menu">
+      <div class="drawer-panel">
+        <div class="overlay-head">
+          <span class="overlay-title" style="font-size:22px;">HARVEST</span>
+          <button type="button" id="drawer-close" class="overlay-close" aria-label="Close menu">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <a href="index.html" class="drawer-link is-active">Home</a>
+        <a href="about.html" class="drawer-link">About</a>
+        <a href="journey.html" class="drawer-link">Journey</a>
+        <a href="events.html" class="drawer-link">Events</a>
+        <a href="people.html" class="drawer-link">People</a>
+        <a href="gallery.html" class="drawer-link">Gallery</a>
+        <a href="collaborations.html" class="drawer-link">Collaborations</a>
+        <a href="contact.html" class="drawer-link">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Mobile Menu Overlay (hidden on desktop >=1024px) -->
+  <div id="mobile-menu" class="mobile-menu-overlay" role="dialog" aria-modal="true" aria-label="Mobile navigation menu" aria-hidden="true" hidden>
+    <div class="mobile-menu-top">
+      <div class="mobile-menu-brands">
+        <img src="assets/presidency-logo.png" alt="Presidency University">
+        <span class="mobile-menu-divider" aria-hidden="true"></span>
+        <img src="assets/harvest-logo.png" alt="HARVEST AgriTech Innovation">
+      </div>
+      <button type="button" id="mobile-menu-close" class="mobile-menu-close" aria-label="Close navigation menu">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2.5 2.5l13 13M15.5 2.5l-13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-menu-link is-active" aria-current="page">Home</a>
+      <a href="about.html" class="mobile-menu-link">About</a>
+      <a href="journey.html" class="mobile-menu-link">Journey</a>
+      <a href="events.html" class="mobile-menu-link">Events</a>
+      <a href="people.html" class="mobile-menu-link">People</a>
+      <a href="gallery.html" class="mobile-menu-link">Gallery</a>
+      <a href="collaborations.html" class="mobile-menu-link">Collaborations</a>
+      <a href="contact.html" class="mobile-menu-link">Contact</a>
+    </nav>
+
+    <div class="mobile-menu-footer">
+      <a href="contact.html" class="mobile-menu-cta">
+        <span>Join Harvest</span>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+          <path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <div class="mobile-menu-socials" aria-label="Follow HARVEST">
+        <a href="#instagram" class="mobile-menu-social" aria-label="Instagram">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5.2" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="2"/>
+            <circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="#linkedin" class="mobile-menu-social" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="5.2" cy="5.6" r="2.2"/>
+            <rect x="3.2" y="9.4" width="4" height="11.6" rx="0.5"/>
+            <path d="M10 9.4h3.8v1.7c.7-1.1 2-2 3.8-2 3.1 0 4.4 2 4.4 5.3v6.6h-4v-5.9c0-1.6-.6-2.7-2.1-2.7-1.4 0-2.1.9-2.1 2.7v5.9h-3.8V9.4z"/>
+          </svg>
+        </a>
+        <a href="#youtube" class="mobile-menu-social" aria-label="YouTube">
+          <svg width="22" height="18" viewBox="0 0 24 18" fill="currentColor" aria-hidden="true">
+            <path d="M23.1 2.8A3 3 0 0 0 21 .7C19.1.2 12 .2 12 .2s-7.1 0-9 .5A3 3 0 0 0 .9 2.8C.4 4.7.4 9 .4 9s0 4.3.5 6.2a3 3 0 0 0 2.1 2.1c1.9.5 9 .5 9 .5s7.1 0 9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-6.2.5-6.2s0-4.3-.5-6.2ZM9.7 12.6V5.4L15.8 9l-6.1 3.6Z"/>
+          </svg>
+        </a>
+        <a href="contact.html" class="mobile-menu-social" aria-label="Email HARVEST">
+          <svg width="22" height="18" viewBox="0 0 24 20" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="21" height="17" rx="2.5" stroke="currentColor" stroke-width="2"/>
+            <path d="M2.5 3.5L12 11l9.5-7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/fit.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/mobile.js"></script>
+</body>
+</html>

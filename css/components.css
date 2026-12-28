@@ -1,0 +1,495 @@
+/* css/components.css — Shared components for HARVEST */
+
+/* =========================================================================
+   1. NAVBAR
+   ========================================================================= */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--navbar-height, 96px);
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 44px 0 43px;
+  border-bottom: 1px solid rgba(10, 31, 68, 0.08);
+  z-index: 50;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--navbar-brand-gap, 20px);
+  text-decoration: none;
+}
+
+.navbar__logo-presidency {
+  height: var(--navbar-logo-pres-h, 68px);
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar__divider {
+  width: var(--navbar-divider-w, 2px);
+  height: var(--navbar-divider-h, 58px);
+  background: #D5DDD0;
+}
+
+.navbar__logo-harvest {
+  height: var(--navbar-logo-harv-h, 64px);
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar__tagline {
+  font-family: var(--font-body);
+  font-size: var(--navbar-tagline-size, 12px);
+  line-height: 1.2;
+  color: var(--navy-950);
+  font-weight: 600;
+  max-width: 220px;
+  text-transform: none;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: var(--navbar-link-gap, 22px);
+  list-style: none;
+}
+
+.navbar__link {
+  font-family: var(--font-body);
+  font-size: var(--navbar-link-size, 15px);
+  font-weight: var(--navbar-link-weight, 600);
+  letter-spacing: var(--navbar-link-spacing, 0.04em);
+  color: var(--navy-950);
+  text-decoration: none;
+  text-transform: uppercase;
+  position: relative;
+  padding: 4px 0;
+  transition: color 150ms ease;
+}
+
+.navbar__link:hover {
+  color: var(--green-700);
+}
+
+.navbar__link.active {
+  color: var(--green-700);
+}
+
+.navbar__link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--green-700);
+  border-radius: 2px;
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--navbar-actions-gap, 32px);
+}
+
+.navbar__actions .btn-primary {
+  width: var(--navbar-btn-w, 236px);
+  height: var(--navbar-btn-h, 55px);
+  font-size: var(--navbar-btn-font, 15px);
+}
+
+.navbar__actions .btn-primary svg {
+  width: var(--navbar-btn-arrow, 18px);
+  height: var(--navbar-btn-arrow, 18px);
+}
+
+.navbar__hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: var(--navbar-burger-w, 36px);
+  height: var(--navbar-burger-h, 24px);
+  cursor: pointer;
+}
+
+.navbar__hamburger span {
+  display: block;
+  height: var(--navbar-burger-span, 3.5px);
+  width: 100%;
+  background: var(--navy-950);
+  border-radius: 2px;
+}
+
+/* Home Navbar Overrides (No tagline, wider spacing) */
+.navbar--home .navbar__tagline {
+  display: none;
+}
+
+.navbar--home .navbar__links {
+  gap: var(--navbar-link-gap, 22px);
+}
+
+/* =========================================================================
+   2. LEFT SOCIAL RAIL
+   ========================================================================= */
+.social-rail {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 85px;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 0;
+  background: transparent;
+  z-index: 40;
+}
+
+.social-rail__label {
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  font-family: var(--font-body);
+  font-size: var(--rail-label-size, 14px);
+  font-weight: 800;
+  letter-spacing: 0.28em;
+  color: var(--rail-label-color, #0A1F44);
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  user-select: none;
+}
+
+.social-rail__line {
+  width: 2px;
+  height: var(--rail-line-h, 50px);
+  background: var(--lime-500);
+  border-radius: 2px;
+  margin-bottom: 24px;
+}
+
+.social-rail__icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--rail-icons-gap, 28px);
+}
+
+.social-rail__link {
+  color: var(--rail-icon-color, #0A1F44);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--rail-icon-box, 30px);
+  height: var(--rail-icon-box, 30px);
+  transition: transform 150ms ease, color 150ms ease;
+}
+
+.social-rail__link:hover {
+  color: var(--rail-icon-hover, #174212);
+  transform: scale(1.15);
+}
+
+.social-rail__link svg {
+  width: var(--rail-icon-svg, 26px);
+  height: var(--rail-icon-svg, 26px);
+}
+
+/* =========================================================================
+   3. BREADCRUMB & EYEBROW
+   ========================================================================= */
+.breadcrumb {
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  color: var(--navy-950);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.breadcrumb a {
+  color: var(--muted);
+}
+
+.breadcrumb span {
+  color: var(--navy-950);
+  font-weight: 600;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.eyebrow svg {
+  width: 38px;
+  height: 14px;
+}
+
+.eyebrow__text {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--green-700);
+}
+
+.eyebrow__line {
+  flex: 1;
+  height: 1px;
+  background: rgba(107, 180, 58, 0.35);
+}
+
+/* =========================================================================
+   4. STAT STRIP
+   ========================================================================= */
+.stat-strip {
+  position: absolute;
+  background: var(--navy-900);
+  border-radius: var(--radius-strip);
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  box-shadow: 0 4px 16px rgba(10, 31, 68, 0.15);
+  overflow: hidden;
+  z-index: 30;
+}
+
+.stat-strip__col {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  height: 100%;
+}
+
+.stat-strip__col:last-child {
+  border-right: none;
+}
+
+.stat-strip__icon {
+  width: 32px;
+  height: 32px;
+  color: var(--lime-300);
+  flex-shrink: 0;
+}
+
+.stat-strip__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.stat-strip__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-strip__label {
+  font-family: var(--font-body);
+  font-size: var(--font-size-stat-label, 12px);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin-bottom: 2px;
+}
+
+.stat-strip__val {
+  font-family: var(--font-body);
+  font-size: var(--font-size-stat-val, 17px);
+  font-weight: 900;
+  color: var(--lime-300);
+  line-height: 1.1;
+}
+
+.stat-strip__sub {
+  font-family: var(--font-body);
+  font-size: var(--font-size-stat-sub, 13px);
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.stat-strip__text-val {
+  font-family: var(--font-body);
+  font-size: var(--font-size-stat-text-val, 15px);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.15;
+}
+
+.stat-strip__text-sub {
+  font-family: var(--font-body);
+  font-size: var(--font-size-stat-text-sub, 12px);
+  color: #8FA2B7;
+}
+
+.stat-strip__text-sub {
+  font-family: var(--font-body);
+  font-size: 9.5px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* =========================================================================
+   5. BUTTONS
+   ========================================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 9999px;
+  padding: 10px 22px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 180ms ease;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--green-700);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background: var(--green-800);
+  box-shadow: 0 2px 8px rgba(45, 106, 22, 0.3);
+}
+
+.btn-primary svg {
+  width: 14px;
+  height: 14px;
+}
+
+.btn-outline {
+  background: #FFFFFF;
+  border: 1px solid #C4D2BF;
+  color: var(--navy-950);
+}
+
+.btn-outline:hover {
+  border-color: var(--green-700);
+  color: var(--green-700);
+}
+
+.btn-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.8);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-view-all:hover {
+  color: var(--lime-300);
+}
+
+/* =========================================================================
+   6. ROUND ARROW BUTTON
+   ========================================================================= */
+.round-arrow {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  flex-shrink: 0;
+  transition: border-color 150ms ease, background 150ms ease;
+}
+
+.round-arrow svg {
+  width: 12px;
+  height: 12px;
+}
+
+.round-arrow:hover {
+  border-color: var(--lime-300);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Light variant (for white cards) */
+.round-arrow--light {
+  border-color: #C8D5C2;
+  color: var(--navy-950);
+}
+
+.round-arrow--light:hover {
+  border-color: var(--green-700);
+  color: var(--green-700);
+}
+
+/* =========================================================================
+   7. CARDS & PILLS
+   ========================================================================= */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(10, 31, 68, 0.1);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--chip-border);
+  background: #FFFFFF;
+  color: var(--ink);
+  transition: all 150ms ease;
+}
+
+.pill.active {
+  background: var(--green-700);
+  border-color: var(--green-700);
+  color: #FFFFFF;
+}
+
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--pill-bg);
+  color: var(--pill-text);
+  font-family: var(--font-body);
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}

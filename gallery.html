@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>if(window.innerWidth<1024&&!/[?&]desktop=1(?:&|$)/.test(location.search))location.replace('m/events.html');</script>
+  <title>Gallery — HARVEST Agri-Tech Innovation Club | Presidency University</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+  <div id="stage">
+    <!-- Shared Header with Tagline (GALLERY active) -->
+    <header class="site-header site-header--tagline reveal" data-delay="0">
+      <div class="header-brands">
+        <a href="index.html" class="brand-presidency" aria-label="Presidency University">
+          <img src="assets/presidency-logo.png" alt="Presidency University" class="brand-presidency-img">
+          <img src="assets/presidency-tagline.png" alt="Gain More Knowledge, Reach Greater Heights" class="brand-presidency-tagline">
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <a href="index.html" class="brand-harvest" aria-label="HARVEST AgriTech Innovation">
+          <img src="assets/harvest-logo.png" alt="HARVEST AgriTech Innovation" class="brand-harvest-img">
+        </a>
+        <span class="brand-tagline-gallery">Hybrid AI and Robotics for Vitality Enhancement and Sustainable Transformation</span>
+      </div>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="journey.html" class="nav-link">Journey</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="people.html" class="nav-link">People</a>
+        <a href="gallery.html" class="nav-link is-active" aria-current="page">Gallery</a>
+        <a href="collaborations.html" class="nav-link">Collaborations</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn-join-header btn-shine">
+          <span>Join Harvest</span>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button type="button" id="menu-btn" class="btn-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+          <svg width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+            <path d="M1 2h26M1 11h26M1 20h26" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Shell: Left Social Rail + Gallery Canvas -->
+    <div class="gallery-shell">
+      <aside class="social-rail gallery-social-rail" aria-label="Follow HARVEST">
+        <span class="rail-label">Follow Harvest</span>
+        <span class="rail-divider" aria-hidden="true"></span>
+        <div class="rail-icons">
+          <!-- TODO: Replace # with official HARVEST Instagram URL -->
+          <a href="#instagram" class="rail-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.2" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/>
+            </svg>
+          </a>
+          <!-- TODO: Replace # with official HARVEST LinkedIn URL -->
+          <a href="#linkedin" class="rail-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="5.2" cy="5.6" r="2.2"/>
+              <rect x="3.2" y="9.4" width="4" height="11.6" rx="0.5"/>
+              <path d="M10 9.4h3.8v1.7c.7-1.1 2-2 3.8-2 3.1 0 4.4 2 4.4 5.3v6.6h-4v-5.9c0-1.6-.6-2.7-2.1-2.7-1.4 0-2.1.9-2.1 2.7v5.9h-3.8V9.4z"/>
+            </svg>
+          </a>
+          <!-- TODO: Replace # with official HARVEST YouTube URL -->
+          <a href="#youtube" class="rail-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 18" fill="currentColor" aria-hidden="true">
+              <path d="M23.1 2.8A3 3 0 0 0 21 .7C19.1.2 12 .2 12 .2s-7.1 0-9 .5A3 3 0 0 0 .9 2.8C.4 4.7.4 9 .4 9s0 4.3.5 6.2a3 3 0 0 0 2.1 2.1c1.9.5 9 .5 9 .5s7.1 0 9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-6.2.5-6.2s0-4.3-.5-6.2ZM9.7 12.6V5.4L15.8 9l-6.1 3.6Z"/>
+            </svg>
+          </a>
+          <a href="contact.html" class="rail-icon" aria-label="Email HARVEST">
+            <svg viewBox="0 0 24 20" fill="none" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="17" rx="2.5" stroke="currentColor" stroke-width="2"/>
+              <path d="M2.5 3.5L12 11l9.5-7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </aside>
+
+      <main class="gallery-main">
+        <!-- Hero Band -->
+        <section class="gallery-hero" aria-label="Our Gallery">
+          <div class="gallery-hero-left">
+            <nav class="breadcrumb reveal" data-delay="40" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span class="breadcrumb-sep" aria-hidden="true">›</span>
+              <span aria-current="page">Gallery</span>
+            </nav>
+
+            <div class="gallery-eyebrow reveal" data-delay="70">
+              <svg width="24" height="10" viewBox="0 0 26 11" fill="none" aria-hidden="true">
+                <path d="M1 1l4 4.5L1 10h3.3l4-4.5L4.3 1H1Z" fill="#174905"/>
+                <path d="M9.5 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H9.5Z" fill="#2f6a0b"/>
+                <path d="M18 1l4 4.5-4 4.5h3.3l4-4.5-4-4.5H18Z" fill="#7ab319"/>
+              </svg>
+              <span class="gallery-eyebrow-text">Our Gallery</span>
+              <span class="gallery-eyebrow-line" aria-hidden="true"></span>
+            </div>
+
+            <h1 class="gallery-headline reveal" data-delay="110">
+              <span class="gallery-headline-line">Moments</span>
+              <span class="gallery-headline-line">
+                <span>That <span class="green">Matter.</span></span>
+                <svg class="gallery-headline-leaf" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="gLeafGrad" x1="8" y1="42" x2="42" y2="8" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#1e5705"/>
+                      <stop offset="55%" stop-color="#5ca00b"/>
+                      <stop offset="100%" stop-color="#a7d41c"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M11 40C9 21 21 9 41 8c-1 20-12 31-30 32Z" fill="url(#gLeafGrad)"/>
+                  <path d="M9 43c8-11 17-21 28-30" stroke="#e4f5be" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+
+            <p class="gallery-copy reveal" data-delay="150">
+              A glimpse into our journey — events, innovations, collaborations<br>
+              and the vibrant community that makes HARVEST what it is.
+            </p>
+          </div>
+
+          <div class="gallery-hero-media reveal" data-delay="140">
+            <img
+              src="assets/gallery-hero.png"
+              alt="Photographer holding a DSLR camera capturing a HARVEST event on the viewfinder screen, with printed text reading Ideas Grow Here and People, Ideas, Innovation, Impact"
+              class="gallery-hero-img"
+            >
+            <img
+              src="assets/gallery-hero-wide.png"
+              alt="Photographer holding a DSLR camera capturing a HARVEST event against extended sunlit bokeh greenery, with printed text reading Ideas Grow Here and People, Ideas, Innovation, Impact"
+              class="gallery-hero-img-wide"
+            >
+          </div>
+        </section>
+
+        <!-- Single-Row Filter Chips + Search + Dropdowns -->
+        <div class="gallery-toolbar reveal" data-delay="210">
+          <div class="gallery-chips" role="tablist" aria-label="Filter gallery">
+            <button type="button" class="g-chip is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="g-chip" role="tab" aria-selected="false" data-filter="events">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M3 9.5h18M8 2.5v4M16 2.5v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="8" cy="13.5" r="1.2" fill="currentColor"/><circle cx="12" cy="13.5" r="1.2" fill="currentColor"/><circle cx="16" cy="13.5" r="1.2" fill="currentColor"/>
+                <circle cx="8" cy="17.2" r="1.2" fill="currentColor"/><circle cx="12" cy="17.2" r="1.2" fill="currentColor"/>
+              </svg>
+              Events
+            </button>
+            <button type="button" class="g-chip" role="tab" aria-selected="false" data-filter="workshops">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2.5l1.6 2.3 2.7-.4.6 2.7 2.5 1.1-.8 2.6L20 13l-1.9 1.9.1 2.7-2.6.9-1.1 2.5-2.5-.8L9.6 21l-1.6-2.2-2.7.2-.7-2.6L2.2 15l1-2.5-1.4-2.2 2-1.8V5.8l2.7-.7 1.2-2.4 2.6.9L12 2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+              Workshops
+            </button>
+            <button type="button" class="g-chip" role="tab" aria-selected="false" data-filter="hackathons">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="9" r="5" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M9.5 13.5v2.2a1.3 1.3 0 0 0 1.3 1.3h2.4a1.3 1.3 0 0 0 1.3-1.3v-2.2M10 19.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 2v1M5 9H3.5M20.5 9H19M7 4.2L6 3.2M17 4.2l1-1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              Hackathons
+            </button>
+            <button type="button" class="g-chip" role="tab" aria-selected="false" data-filter="industry-visits">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="4" width="11" height="17" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M14 9h5.5A1.5 1.5 0 0 1 21 10.5V21H14M2 21h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M6.5 8.5h4M6.5 12h4M6.5 15.5h4M17 13h1.5M17 16.5h1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              Industry Visits
+            </button>
+            <button type="button" class="g-chip" role="tab" aria-selected="false" data-filter="seminars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4h-.0A2.5 2.5 0 0 1 4 13.5v-8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <circle cx="12" cy="8.2" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M9.5 13c.5-1.6 1.5-2.3 2.5-2.3s2 .7 2.5 2.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              Seminars
+            </button>
+            <button type="button" class="g-chip" role="tab" aria-selected="false" data-filter="community">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="7.5" r="3" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M6.5 19.5v-2a5.5 5.5 0 0 1 11 0v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="5.5" cy="9.5" r="2.2" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M6 19H2.5v-1.5a3.5 3.5 0 0 1 3.3-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <circle cx="18.5" cy="9.5" r="2.2" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M18 19h3.5v-1.5a3.5 3.5 0 0 0-3.3-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              Community
+            </button>
+            <button type="button" class="g-chip" role="tab" aria-selected="false" data-filter="celebrations">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2.5l2.2 3.1 3.8-.5.8 3.7 3.2 2-1.8 3.4 1.3 3.6-3.6 1.2-1.3 3.6-3.6-1-3.1 2.2-2.2-3.1-3.8.5-.8-3.7-3.2-2 1.8-3.4-1.3-3.6 3.6-1.2 1.3-3.6 3.6 1L12 2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M12 7.5l1.2 2.5 2.8.4-2 2 .5 2.8L12 13.8l-2.5 1.4.5-2.8-2-2 2.8-.4L12 7.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+              Celebrations
+            </button>
+          </div>
+
+          <div class="gallery-controls">
+            <label class="g-search-wrap" aria-label="Search gallery">
+              <input type="search" id="gallery-search" class="g-search" placeholder="Search photos or events..." autocomplete="off">
+              <svg class="g-search-icon" width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6.3" stroke="currentColor" stroke-width="1.9"/>
+                <path d="M13.8 13.8L18 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+              </svg>
+            </label>
+
+            <div class="g-select-wrap">
+              <select id="filter-year" class="g-select" aria-label="Filter by year">
+                <option value="all">All Years</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+              </select>
+              <svg class="g-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <div class="g-select-wrap">
+              <select id="filter-cat" class="g-select" aria-label="Filter by category">
+                <option value="all">All Categories</option>
+                <option value="events">Events</option>
+                <option value="workshops">Workshops</option>
+                <option value="hackathons">Hackathons</option>
+                <option value="industry-visits">Industry Visits</option>
+                <option value="seminars">Seminars</option>
+                <option value="community">Community</option>
+                <option value="celebrations">Celebrations</option>
+              </select>
+              <svg class="g-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content Grid: 4x2 Photo Tiles + Right Info Column -->
+        <div class="gallery-content">
+          <div class="gallery-grid-wrap">
+            <div class="gallery-grid" id="gallery-grid">
+              <button type="button" class="g-tile reveal" data-delay="260" data-cat="events" data-year="2023" data-title="Inaugural Event 2023" data-caption="Building a greener tomorrow together." data-img="assets/gallery-tile-1.png">
+                <img src="assets/gallery-tile-1.png" alt="HARVEST Inaugural Event 2023 stage panel" class="g-tile-img">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">Inaugural Event 2023</span>
+                    <span class="g-tile-sub">Building a greener tomorrow together.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+
+              <button type="button" class="g-tile reveal" data-delay="300" data-cat="workshops" data-year="2025" data-title="AI in Agriculture Workshop" data-caption="Hands-on innovation in action." data-img="assets/gallery-tile-2.png">
+                <img src="assets/gallery-tile-2.png" alt="Students building electronics at AI in Agriculture Workshop" class="g-tile-img g-img-faces">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">AI in Agriculture Workshop</span>
+                    <span class="g-tile-sub">Hands-on innovation in action.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+
+              <button type="button" class="g-tile reveal" data-delay="340" data-cat="hackathons" data-year="2024" data-title="HARVEST Hackathon" data-caption="Ideas. Solutions. Real Impact." data-img="assets/gallery-tile-3.png">
+                <img src="assets/gallery-tile-3.png" alt="HARVEST Hackathon group photo in front of Presidency University" class="g-tile-img g-img-faces">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">HARVEST Hackathon</span>
+                    <span class="g-tile-sub">Ideas. Solutions. Real Impact.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+
+              <button type="button" class="g-tile reveal" data-delay="380" data-cat="events" data-year="2024" data-title="Prototype Showcase" data-caption="From ideas to implementation." data-img="assets/gallery-tile-4.png">
+                <img src="assets/gallery-tile-4.png" alt="Precision robotic arm tending a sprout at Prototype Showcase" class="g-tile-img">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">Prototype Showcase</span>
+                    <span class="g-tile-sub">From ideas to implementation.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+
+              <button type="button" class="g-tile reveal" data-delay="420" data-cat="seminars" data-year="2024" data-title="Expert Talk Series" data-caption="Learning from industry leaders." data-img="assets/gallery-tile-5.png">
+                <img src="assets/gallery-tile-5.png" alt="Speaker presenting at the Expert Talk Series seminar" class="g-tile-img g-img-faces">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">Expert Talk Series</span>
+                    <span class="g-tile-sub">Learning from industry leaders.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+
+              <button type="button" class="g-tile reveal" data-delay="460" data-cat="industry-visits" data-year="2025" data-title="Industry Visit" data-caption="Bridging classroom and real world." data-img="assets/gallery-tile-6.png">
+                <img src="assets/gallery-tile-6.png" alt="HARVEST students on an outdoor Industry Visit" class="g-tile-img g-img-faces">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">Industry Visit</span>
+                    <span class="g-tile-sub">Bridging classroom and real world.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+
+              <button type="button" class="g-tile reveal" data-delay="500" data-cat="celebrations" data-year="2025" data-title="HARVEST Day" data-caption="Celebrating our community." data-img="assets/gallery-tile-7.png">
+                <img src="assets/gallery-tile-7.png" alt="Members gathered in front of green backdrop on HARVEST Day" class="g-tile-img g-img-faces">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">HARVEST Day</span>
+                    <span class="g-tile-sub">Celebrating our community.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+
+              <button type="button" class="g-tile reveal" data-delay="540" data-cat="community" data-year="2024" data-title="Competitions" data-caption="Turning ideas into recognition." data-img="assets/gallery-tile-8.png">
+                <img src="assets/gallery-tile-8.png" alt="Winning team holding check at Smart India Hackathon" class="g-tile-img g-img-faces">
+                <span class="g-tile-scrim" aria-hidden="true"></span>
+                <div class="g-tile-overlay">
+                  <div class="g-tile-text">
+                    <span class="g-tile-title">Competitions</span>
+                    <span class="g-tile-sub">Turning ideas into recognition.</span>
+                  </div>
+                  <span class="g-tile-arrow" aria-hidden="true">
+                    <svg width="11" height="9" viewBox="0 0 16 12" fill="none"><path d="M1 6h13M9.5 1.5L14 6l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </div>
+              </button>
+            </div>
+            <p class="gallery-empty" id="gallery-empty" hidden>No photos found</p>
+          </div>
+
+          <!-- Right Sidebar: Numbers + Video + Quote -->
+          <aside class="gallery-side">
+            <section class="g-numbers-card reveal" data-delay="320" aria-label="Our Gallery in Numbers">
+              <svg class="gn-leaves-bg" viewBox="0 0 90 90" fill="none" aria-hidden="true">
+                <path d="M76 80C46 58 46 24 84 6c10 26 8 56-8 74Z" fill="#dbead0" opacity="0.55"/>
+                <path d="M70 72C36 68 18 46 14 20c28 6 48 26 56 52Z" fill="#e6f1de" opacity="0.65"/>
+              </svg>
+              <h2 class="gn-title">
+                Our Gallery<br>In Numbers
+                <svg class="gn-leaf" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M11 40C9 21 21 9 41 8c-1 20-12 31-30 32Z" fill="url(#gLeafGrad)"/>
+                  <path d="M9 43c8-11 17-21 28-30" stroke="#e4f5be" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </h2>
+
+              <div class="gn-grid">
+                <div class="gn-item">
+                  <svg class="gn-icon" width="32" height="28" viewBox="0 0 36 30" fill="none" aria-hidden="true">
+                    <path d="M4 9a3 3 0 0 1 3-3h4l2.2-3h9.6L25 6h4a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V9Z" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="18" cy="16.5" r="5.5" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                  <div class="gn-copy">
+                    <span class="gn-val">--</span>
+                    <span class="gn-lbl">Photos &amp; Videos</span>
+                  </div>
+                </div>
+
+                <div class="gn-item">
+                  <svg class="gn-icon" width="30" height="30" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+                    <rect x="4" y="6" width="26" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+                    <path d="M4 12.5h26M11 3v6M23 3v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="10" y="17" width="3" height="3" fill="currentColor"/>
+                    <rect x="15.5" y="17" width="3" height="3" fill="currentColor"/>
+                    <rect x="21" y="17" width="3" height="3" fill="currentColor"/>
+                    <rect x="10" y="22.5" width="3" height="3" fill="currentColor"/>
+                    <rect x="15.5" y="22.5" width="3" height="3" fill="currentColor"/>
+                  </svg>
+                  <div class="gn-copy">
+                    <span class="gn-val">14</span>
+                    <span class="gn-lbl">Events Planned, 2026-27</span>
+                  </div>
+                </div>
+
+                <div class="gn-item">
+                  <svg class="gn-icon" width="32" height="28" viewBox="0 0 40 34" fill="none" aria-hidden="true">
+                    <circle cx="20" cy="10" r="4.5" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 28v-3a8 8 0 0 1 16 0v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="8" cy="13" r="3.2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M9 27H4v-2a5.5 5.5 0 0 1 6.5-5.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="32" cy="13" r="3.2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M31 27h5v-2a5.5 5.5 0 0 0-6.5-5.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                  <div class="gn-copy">
+                    <span class="gn-val">--</span>
+                    <span class="gn-lbl">Members (to be updated)</span>
+                  </div>
+                </div>
+
+                <div class="gn-item">
+                  <svg class="gn-icon" width="30" height="28" viewBox="0 0 34 30" fill="none" aria-hidden="true">
+                    <rect x="3" y="4" width="28" height="22" rx="3" stroke="currentColor" stroke-width="2"/>
+                    <path d="M4 22l7.5-7.5 5.5 5 5.5-6.5L30 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="11.5" cy="10.5" r="2" fill="currentColor"/>
+                  </svg>
+                  <div class="gn-copy">
+                    <span class="gn-val">--</span>
+                    <span class="gn-lbl">Years of Memories</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Video Card -->
+            <button type="button" id="video-btn" class="g-video-card reveal" data-delay="420" aria-label="Play A Glimpse of HARVEST video">
+              <img src="assets/gallery-video.png" alt="Drone flying above a sunlit green crop field at sunrise" class="g-video-img">
+              <span class="g-video-scrim" aria-hidden="true"></span>
+              <span class="g-video-meta">
+                <span class="g-video-text">
+                  <span class="g-video-title">A Glimpse of HARVEST</span>
+                  <span class="g-video-sub">Watch Our Journey</span>
+                </span>
+                <span class="g-video-dur">02:36</span>
+              </span>
+            </button>
+
+            <!-- Quote Card -->
+            <aside class="g-quote-card reveal" data-delay="500" aria-label="Gallery quote">
+              <span class="gq-mark" aria-hidden="true">“</span>
+              <p class="gq-text">More than just pictures,<br>these are stories of people, purpose,<br>and progress.”</p>
+              <span class="gq-rule" aria-hidden="true"></span>
+              <svg class="gq-leaf" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M11 40C9 21 21 9 41 8c-1 20-12 31-30 32Z" fill="url(#gLeafGrad)"/>
+                <path d="M9 43c8-11 17-21 28-30" stroke="#e4f5be" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </aside>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <!-- Shared Stats Band with "Ideas Grow Here" (14px bottom gap) -->
+    <div class="gallery-stats-wrap">
+      <section class="stats-band gallery-stats-band reveal" data-delay="560" aria-label="HARVEST highlights">
+        <div class="stat-item">
+          <svg class="stat-icon" width="42" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <rect x="4" y="8" width="36" height="31" rx="4" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 16h36M14 4v8M30 4v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <rect x="11" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="20" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="29" y="22" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="11" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="20" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+            <rect x="29" y="29" width="4" height="3.5" rx="0.8" fill="currentColor"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Established On</span>
+            <span class="stat-value-lime">10 NOV 2023</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="48" height="42" viewBox="0 0 50 42" fill="none" aria-hidden="true">
+            <circle cx="25" cy="12" r="5.5" stroke="currentColor" stroke-width="2"/>
+            <path d="M15.5 34v-4.5a9.5 9.5 0 0 1 19 0V34a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="10.5" cy="16" r="4" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M11.5 33.5H5a2 2 0 0 1-2-2v-2.2A7 7 0 0 1 13.8 23" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+            <circle cx="39.5" cy="16" r="4" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M38.5 33.5H45a2 2 0 0 0 2-2v-2.2A7 7 0 0 0 36.2 23" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Club Members</span>
+            <span class="stat-value-lime">--</span>
+            <span class="stat-value-sub">members (to be updated)</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="45" height="45" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+            <circle cx="21" cy="25" r="16" stroke="currentColor" stroke-width="2"/>
+            <circle cx="21" cy="25" r="10.5" stroke="currentColor" stroke-width="1.9"/>
+            <circle cx="21" cy="25" r="5" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M21 25L39 7M34 6h5v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M33.5 12.5l4-4M38 11l3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Events &amp; Initiatives</span>
+            <span class="stat-value-lime">14</span>
+            <span class="stat-value-sub">events planned, 2026-27</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="50" height="41" viewBox="0 0 54 42" fill="none" aria-hidden="true">
+            <path d="M22.5 11.5h5.2a3.5 3.5 0 0 1 2.4 1L40 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 16l6.8-6.8a2.5 2.5 0 0 1 3.5 0l3.7 3.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M51 16l-6.8-6.8a2.5 2.5 0 0 0-3.5 0l-8.2 8.2a3 3 0 0 1-4.2 0l-2.3-2.3a3 3 0 0 0-4.2 0l-3.3 3.3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4.5 22.5l9.5 9.5a3.2 3.2 0 0 0 4.5 0l1.2-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M49.5 22.5l-10 10a3 3 0 0 1-4.2 0l-1.5-1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18.5 29.5l3.8 3.8a2.8 2.8 0 0 0 4 0l1.2-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 27.5l4.2 4.2a2.6 2.6 0 0 0 3.7 0l1.1-1.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M29 24.5l4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4 16.5l4.5 4.5M50 16.5l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Collaborations</span>
+            <span class="stat-value-text">Industry &amp; Academia<br>Partners</span>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <svg class="stat-icon" width="42" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <circle cx="22" cy="22" r="18" stroke="currentColor" stroke-width="2"/>
+            <ellipse cx="22" cy="22" rx="8.5" ry="18" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M4 22h36M7.5 13h29M7.5 31h29M22 4v36" stroke="currentColor" stroke-width="1.7"/>
+          </svg>
+          <div class="stat-copy">
+            <span class="stat-label">Focus Areas</span>
+            <span class="stat-value-text">AI<span class="stat-dot" aria-hidden="true"></span>Robotics<br>AgriTech<span class="stat-dot" aria-hidden="true"></span>Sustainability</span>
+          </div>
+        </div>
+
+        <div class="stats-ideas-mark">
+          <span class="stats-ideas-script">
+            Ideas<br>Grow<br>Here
+          </span>
+          <svg class="stats-ideas-leaf" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M11 40C9 21 21 9 41 8c-1 20-12 31-30 32Z" fill="#a6cf0e"/>
+            <path d="M9 43c8-11 17-21 28-30" stroke="#e4f5be" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </section>
+    </div>
+
+    <!-- Full-screen Lightbox Overlay (close via X, Esc, or click outside) -->
+    <div id="lightbox" class="overlay-backdrop lightbox-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="overlay-card lightbox-card">
+        <div class="overlay-head">
+          <div>
+            <h2 id="lightbox-title" class="overlay-title" style="font-size:24px;">Photo</h2>
+            <p id="lightbox-caption" style="font-size:13.5px; color:#475569; margin-top:2px;"></p>
+          </div>
+          <button type="button" id="lightbox-close" class="overlay-close" aria-label="Close lightbox">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <img id="lightbox-img" alt="" class="lightbox-img" hidden>
+      </div>
+    </div>
+
+    <!-- Video TODO Overlay -->
+    <div id="video-modal" class="overlay-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <div class="overlay-card">
+        <div class="overlay-head">
+          <h2 id="video-modal-title" class="overlay-title" style="font-size:24px;">A Glimpse of HARVEST</h2>
+          <button type="button" id="video-close" class="overlay-close" aria-label="Close video dialog">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <p style="font-size:14px; line-height:1.55; color:#334155;">
+          <strong>TODO:</strong> Embed official HARVEST recap video (02:36) once YouTube/video asset URL is provided.
+        </p>
+      </div>
+    </div>
+
+    <!-- Navigation Drawer Overlay -->
+    <div id="nav-drawer" class="drawer-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation menu">
+      <div class="drawer-panel">
+        <div class="overlay-head">
+          <span class="overlay-title" style="font-size:22px;">HARVEST</span>
+          <button type="button" id="drawer-close" class="overlay-close" aria-label="Close menu">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <a href="index.html" class="drawer-link">Home</a>
+        <a href="about.html" class="drawer-link">About</a>
+        <a href="journey.html" class="drawer-link">Journey</a>
+        <a href="events.html" class="drawer-link">Events</a>
+        <a href="people.html" class="drawer-link">People</a>
+        <a href="gallery.html" class="drawer-link is-active">Gallery</a>
+        <a href="collaborations.html" class="drawer-link">Collaborations</a>
+        <a href="contact.html" class="drawer-link">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/fit.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,985 @@
+/* css/journey.css — Journey page layout matching reference/pages/journey-1440x960.png */
+
+/* =========================================================
+   Header Tagline (opt-in on subpages; Home/About untouched)
+   ========================================================= */
+.brand-tagline-journey {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.22;
+  color: #162231;
+  position: absolute;
+  left: 285px;
+  top: 66px;
+  width: 495px;
+  max-width: none;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.site-header--tagline.is-inline-tagline .brand-tagline-journey {
+  position: static;
+  margin-left: 16px;
+  width: auto;
+  max-width: 300px;
+  white-space: normal;
+  flex-shrink: 0;
+}
+
+.site-header--tagline.is-inline-tagline .header-nav {
+  gap: var(--journey-nav-gap, 24px);
+}
+
+/* =========================================================
+   Main Shell: Left Social Rail + Right Content Canvas
+   ========================================================= */
+.journey-shell {
+  position: relative;
+  flex: 1 1 760px;
+  min-height: 760px;
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  z-index: 5;
+}
+
+/* Social rail starts >= 30px below Presidency tagline (bottom y=111 -> label top y=142) */
+.journey-social-rail {
+  height: auto;
+  flex: 0 0 88px;
+  width: 88px;
+  padding-top: 46px;
+  padding-left: 2px;
+}
+
+.journey-social-rail .rail-divider {
+  height: 36px;
+  margin: 10px 0 12px;
+}
+
+.journey-social-rail .rail-icons {
+  gap: 20px;
+}
+
+.journey-main {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================================
+   Hero Area (y 96..382 — zero bleed onto 2023..Beyond labels)
+   ========================================================= */
+.journey-hero {
+  position: relative;
+  flex: 0 0 286px;
+  height: 286px;
+  display: grid;
+  grid-template-columns: minmax(550px, auto) minmax(700px, 1fr);
+  column-gap: 0;
+  align-items: stretch;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.journey-hero-left {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 10px 10px 8px 18px;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #485665;
+  margin-bottom: 10px;
+}
+
+.breadcrumb a {
+  color: #1f334a;
+  transition: color 0.16s ease;
+}
+
+.breadcrumb a:hover {
+  color: var(--green-mid);
+}
+
+.breadcrumb-sep {
+  color: #83909b;
+  font-size: 13px;
+}
+
+.journey-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.journey-eyebrow-text {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #1d2f45;
+  white-space: nowrap;
+}
+
+.journey-eyebrow-line {
+  width: 124px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(45, 106, 22, 0.45) 0%, rgba(45, 106, 22, 0) 100%);
+}
+
+/* Same visual weight as About headline (Barlow Condensed 800 italic) */
+.journey-headline {
+  font-family: var(--font-display);
+  font-size: 70px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: #051c39;
+}
+
+.journey-headline-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.journey-headline .green {
+  color: #184e05;
+}
+
+.journey-headline-leaf {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  margin-top: -2px;
+}
+
+.journey-copy {
+  margin-top: 10px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.38;
+  color: #182534;
+  white-space: nowrap;
+}
+
+/* Hero Right Photo: clipped cleanly at row bottom so years sit on pure white */
+.journey-hero-media {
+  position: relative;
+  height: 286px;
+  z-index: 1;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.journey-hero-img {
+  height: 293px;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  object-position: right top;
+  display: block;
+}
+
+.journey-hero-img-wide {
+  display: none;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: right top;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 100%);
+}
+
+/* =========================================================
+   Main Content Grid (Timeline + Numbers + Key Milestones)
+   ========================================================= */
+.journey-grid {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 268px;
+  grid-template-rows: minmax(0, 1fr) 136px;
+  column-gap: 18px;
+  row-gap: 12px;
+  padding: 0 26px 10px 8px;
+  z-index: 6;
+}
+
+/* =========================================================
+   Timeline Track & 5 Photo Cards
+   ========================================================= */
+.timeline-section {
+  grid-column: 1;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+  min-height: 0;
+}
+
+.timeline-track-wrap {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* Connecting line draws in left-to-right */
+.timeline-rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 49px;
+  height: 2px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.timeline-rail-line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(64, 120, 24, 0.28) 0%, #4d8a16 8%, #4d8a16 92%, rgba(64, 120, 24, 0.22) 100%);
+  transform-origin: left center;
+  animation: drawLine 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+}
+
+@keyframes drawLine {
+  from { transform: scaleX(0); opacity: 0.4; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+
+.timeline-rail-node {
+  position: absolute;
+  top: -3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fdfdfd;
+  border: 1.5px solid #4d8a16;
+  transform: translateX(-50%);
+}
+
+.node-gap-1 { left: 20%; }
+.node-gap-2 { left: 40%; }
+.node-gap-3 { left: 60%; }
+.node-gap-4 { left: 80%; }
+
+.timeline-cols {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+
+.timeline-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  min-height: 0;
+}
+
+.tl-year-row {
+  height: 38px;
+  padding-top: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.tl-year {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: #103a04;
+  line-height: 1;
+}
+
+.tl-year-leaf {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-top: -3px;
+}
+
+.tl-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #357008;
+  border: 5px solid #fdfdfd;
+  box-shadow: 0 0 0 2px #357008;
+  display: block;
+  flex-shrink: 0;
+  margin: 0 0 8px;
+  transform-origin: center;
+  animation: dotPop 0.36s cubic-bezier(0.34, 1.56, 0.64, 1) var(--dot-delay, 260ms) both;
+}
+
+@keyframes dotPop {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Timeline Card */
+.tl-card {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbf8 100%);
+  border: 1px solid #e1e8e4;
+  border-radius: var(--radius-card);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    0 2px 5px rgba(5, 25, 58, 0.05),
+    0 10px 22px rgba(5, 25, 58, 0.07);
+  padding: 6px 6px 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+}
+
+.tl-card:hover {
+  transform: translateY(-6px);
+  border-color: #c2d6b4;
+  box-shadow:
+    inset 0 1px 0 #ffffff,
+    0 6px 14px rgba(5, 25, 58, 0.09),
+    0 16px 30px rgba(17, 56, 2, 0.14);
+}
+
+.tl-card-media {
+  position: relative;
+  width: 100%;
+  height: 82px;
+  border-radius: 5px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #edf1ef;
+}
+
+.tl-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.tl-img-faces {
+  object-position: center 22%;
+}
+
+.tl-card-body {
+  padding: 8px 6px 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-height: 0;
+}
+
+.tl-card-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  color: #133c06;
+  line-height: 1.04;
+  white-space: nowrap;
+}
+
+.tl-card-desc {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.24;
+  color: #1f2b38;
+}
+
+.tl-card-foot {
+  position: relative;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  padding: 0 0 2px 6px;
+  flex-shrink: 0;
+}
+
+.tl-card-bar {
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background: #2f6c09;
+}
+
+.tl-card-corner {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(135deg, transparent 48%, #2e6d08 49%, #194702 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 0 4px 3px 0;
+}
+
+.tl-card-corner svg {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tl-card:hover .tl-card-corner svg {
+  transform: translateX(2px);
+}
+
+/* =========================================================
+   Right Dark Panel: Our Journey in Numbers (overlaps hero edge)
+   ========================================================= */
+.numbers-panel {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: start;
+  margin-top: -16px;
+  height: 406px;
+  position: relative;
+  border-radius: 12px;
+  padding: 20px 20px 16px;
+  background:
+    radial-gradient(circle at 18% 0%, rgba(166, 196, 11, 0.08) 0%, rgba(0, 29, 57, 0) 56%),
+    linear-gradient(180deg, #022648 0%, #001c37 56%, #00152a 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 4px 10px rgba(0, 20, 42, 0.18),
+    0 16px 34px rgba(0, 20, 42, 0.22);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  z-index: 8;
+}
+
+.numbers-dots-tr {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 96px;
+  height: 112px;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(166, 204, 24, 0.42) 1.4px, transparent 1.6px);
+  background-size: 11px 11px;
+  mask-image: linear-gradient(225deg, #000 35%, transparent 92%);
+  -webkit-mask-image: linear-gradient(225deg, #000 35%, transparent 92%);
+}
+
+.numbers-head {
+  position: relative;
+  z-index: 1;
+}
+
+.numbers-title {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+  line-height: 1.02;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.numbers-leaf {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  vertical-align: -2px;
+  margin-left: 8px;
+}
+
+.numbers-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.numbers-row {
+  display: grid;
+  grid-template-columns: 42px 58px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 10px;
+}
+
+.numbers-icon {
+  color: #a6c40b;
+  justify-self: center;
+}
+
+.numbers-val {
+  font-family: var(--font-display);
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 0.96;
+  color: #a8cb11;
+  white-space: nowrap;
+}
+
+.numbers-lbl {
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.24;
+  color: #e6eef5;
+}
+
+.numbers-foot {
+  position: relative;
+  z-index: 1;
+  padding-top: 2px;
+}
+
+.numbers-tagline {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 400;
+  color: #dce6f0;
+  margin-bottom: 8px;
+  white-space: nowrap;
+}
+
+.numbers-progress {
+  width: 48%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.numbers-progress-fill {
+  display: block;
+  width: 45%;
+  height: 100%;
+  background: #a8cb11;
+  transform-origin: left center;
+  animation: drawLine 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+}
+
+/* =========================================================
+   Bottom Key Milestones Carousel Panel
+   ========================================================= */
+.milestones-panel {
+  grid-column: 1;
+  grid-row: 2;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbf8 100%);
+  border: 1px solid #e1e8e4;
+  border-radius: 10px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    0 2px 5px rgba(5, 25, 58, 0.05),
+    0 10px 22px rgba(5, 25, 58, 0.06);
+  display: flex;
+  align-items: center;
+  padding: 10px 12px 10px 14px;
+  gap: 10px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.ms-intro {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+}
+
+.ms-title {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 0.93;
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+  color: #051c39;
+}
+
+.btn-explore-story {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1.3px solid #2b4059;
+  background: linear-gradient(180deg, #ffffff 0%, #f7faf8 100%);
+  color: #0e223b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(5, 25, 58, 0.06);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+}
+
+.btn-explore-story:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(5, 25, 58, 0.12);
+}
+
+.btn-shine-light::after {
+  background: linear-gradient(
+    90deg,
+    rgba(141, 190, 34, 0) 0%,
+    rgba(141, 190, 34, 0.24) 50%,
+    rgba(141, 190, 34, 0) 100%
+  );
+}
+
+.ms-divider {
+  width: 1px;
+  height: 82px;
+  background: #e1e8e4;
+  flex-shrink: 0;
+}
+
+.ms-carousel {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ms-arrow {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid #d7e0dc;
+  background: #ffffff;
+  color: #162638;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(5, 25, 58, 0.07);
+  transition: border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.ms-arrow svg {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ms-arrow:hover {
+  border-color: #2f6c09;
+  color: #2f6c09;
+  box-shadow: 0 4px 10px rgba(17, 56, 2, 0.14);
+}
+
+.ms-arrow-prev:hover svg {
+  transform: translateX(-3px);
+}
+
+.ms-arrow-next:hover svg {
+  transform: translateX(3px);
+}
+
+.ms-items {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  align-items: start;
+}
+
+.ms-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  border-radius: 6px;
+  padding: 0;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ms-card:hover {
+  transform: translateY(-3px);
+}
+
+.ms-card.is-highlighted {
+  box-shadow: 0 0 0 1.5px #5a9c0e;
+  background: #f5faee;
+}
+
+.ms-photo-wrap {
+  width: 100%;
+  height: 66px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #edf1ef;
+  margin-bottom: 5px;
+}
+
+.ms-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+.ms-card-title {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: #13233a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.ms-card-date {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #516170;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   Shared Stats Band with "Ideas Grow Here" (14px bottom gap)
+   ========================================================= */
+.journey-stats-wrap {
+  flex: 0 0 104px;
+  padding: 4px 23px 14px 26px;
+  display: flex;
+  align-items: stretch;
+  position: relative;
+  z-index: 12;
+}
+
+.journey-stats-band {
+  height: 86px;
+  width: 100%;
+  grid-template-columns: 1.04fr 0.94fr 1.04fr 1fr 1.06fr auto;
+  padding-right: 28px;
+}
+
+.journey-stats-band .stat-item {
+  height: 62px;
+  padding: 0 12px;
+}
+
+.stats-ideas-mark {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 18px;
+  padding-right: 6px;
+  flex-shrink: 0;
+}
+
+.stats-ideas-script {
+  font-family: var(--font-script);
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 0.84;
+  color: #f4f7f2;
+  transform: rotate(-5deg);
+  display: block;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.stats-ideas-leaf {
+  width: 24px;
+  height: 24px;
+  margin-left: -2px;
+  margin-top: -32px;
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   Wide-Stage Adjustments (1920x935, 1366x650)
+   ========================================================= */
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-hero {
+  flex: 0 0 292px;
+  height: 292px;
+  grid-template-columns: auto minmax(900px, 1fr);
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-hero-left {
+  padding: 10px 40px 8px 34px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-headline {
+  font-size: 80px;
+  line-height: 0.87;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-headline-leaf {
+  width: 54px;
+  height: 54px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-copy {
+  font-size: 17.5px;
+  line-height: 1.38;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-hero-media {
+  height: 292px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-hero-img {
+  display: none;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-hero-img-wide {
+  display: block;
+  object-position: right 22%;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .journey-grid {
+  grid-template-columns: minmax(0, 1fr) 316px;
+  column-gap: 24px;
+  padding: 0 28px 10px 14px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .timeline-cols {
+  gap: 18px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .tl-card-media {
+  height: 102px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .tl-card-body {
+  padding: 8px 9px 2px;
+  gap: 3px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .tl-card-title {
+  font-size: 19px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .tl-card-desc {
+  font-size: 14px;
+  line-height: 1.34;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .tl-card-foot {
+  height: 22px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .numbers-panel {
+  margin-top: -16px;
+  height: 416px;
+  padding: 22px 24px 18px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .numbers-row {
+  grid-template-columns: 44px 66px minmax(0, 1fr);
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .numbers-val {
+  font-size: 34px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .numbers-lbl {
+  font-size: 13.5px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .ms-intro {
+  flex: 0 0 198px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .ms-items {
+  gap: 18px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .ms-photo-wrap {
+  height: 76px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .ms-card-title {
+  font-size: 14px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .ms-card-date {
+  font-size: 12.5px;
+}
+
+.site-header--tagline.is-inline-tagline ~ .journey-shell .milestones-panel {
+  padding: 10px 22px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .timeline-rail-line,
+  .tl-dot,
+  .numbers-progress-fill {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  .tl-card:hover,
+  .tl-card:hover .tl-card-corner svg,
+  .ms-card:hover,
+  .ms-arrow:hover svg,
+  .btn-explore-story:hover {
+    transform: none !important;
+  }
+}
